@@ -1,18 +1,18 @@
 # Welcome to the WorldEdit-CSharp wiki!
 
-## General Commands
+# [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
 /help
 /undo
 /redo
 
-## Navigation Commands
+# [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
 /up
 
-## Selection Commands
+# [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
 /wand
 /pos
 
-## Region Commands
+# [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
 /set
 /line
 /replace
@@ -29,7 +29,7 @@
 /forest
 /tree
 
-## Generation Commands
+# [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
 /floor
 /cube
 /sphere
@@ -40,7 +40,7 @@
 /ring
 /ringarray
 
-## Schematic and Clipboard Commands
+# [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
 /schem
 /copy
 /cut
@@ -49,7 +49,7 @@
 /flip
 /clearclipboard
 
-## Brush Commands
+# [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
 /brush [on/off] (block(,array)) (size)
 /brush block [block(,array)]
 /brush shape [shape]
