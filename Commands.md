@@ -47,7 +47,7 @@
 | **/up**                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go upwards some distance.                                                            |
-| **Usage**                      | `/p [amount]`                                                                        |
+| **Usage**                      | `/up [amount]`                                                                       |
 | `[amount]`                     | Distance to go upwards.                                                              |
 
 ***
