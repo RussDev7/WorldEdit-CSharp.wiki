@@ -21,6 +21,7 @@
 ***
 
 # [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
+
 | **/help**       |                                               |
 |-----------------|-----------------------------------------------|
 | **Description** | Display all available commands.               |
@@ -42,17 +43,34 @@
 ***
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
-/up
+
+| **/up**         |                                               |
+|-----------------|-----------------------------------------------|
+| **Description** | Go upwards some distance.                     |
+| **Usage**       | `/p [amount]`                                 |
+| `[amount]`      | Distance to go upwards.                       |
 
 ***
 
 # [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
-/wand
-/pos
+
+| **/wand**       |                                               |
+|-----------------|-----------------------------------------------|
+| **Description** | Go upwards some distance.                     |
+| **Usage**       | `/wand [on/off]`                              |
+| `[on/off]`      | Toggles on or off the wands functionality.    |
+
+| **/pos**        |                                               |
+|-----------------|-----------------------------------------------|
+| **Description** | Set positions.                                |
+| **Usage**       | `/pos [pos1/pos2..]`                          |
+| `[pos1]`        | Coordinates to set the primary position to.   |
+| `[pos2..]`      | Coordinates to add as secondary positions.    |
 
 ***
 
 # [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
+
 /set
 /line
 /replace
@@ -72,6 +90,7 @@
 ***
 
 # [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
+
 /floor
 /cube
 /sphere
@@ -85,6 +104,7 @@
 ***
 
 # [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
+
 /schem
 /copy
 /cut
@@ -96,6 +116,7 @@
 ***
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
+
 /brush [on/off] (block(,array)) (size)
 /brush block [block(,array)]
 /brush shape [shape]
