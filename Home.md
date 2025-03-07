@@ -9,21 +9,23 @@
 /up
 
 ## Selection Commands
-/pos
 /wand
+/pos
 
 ## Region Commands
 /set
 /line
 /replace
+/allexcept [source block(,array)] (to block(,array))
+/walls
 /smooth
 /stack
 /spell [words(@linebreak)/(/paste)] [block(,array)] (flip) (rotate)
-/allexcept [source block(,array)] (to block(,array))
 /hollow
 /fill
 /wrap [replace block(,array)] (exclude surface)
 /matrix [radius] [spacing] (snow) (defualt(,array))
+/snow
 /forest
 /tree
 
