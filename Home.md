@@ -10,62 +10,62 @@
 
 ***
 
-| **Note:**                                                                                                     |
-|---------------------------------------------------------------------------------------------------------------|
-| Arguments enclosed in `( )` are optional, those enclosed in `[ ]` are required.                               |
+| **Note:**                                                                                                             |
+|-----------------------------------------------------------------------------------------------------------------------|
+| Arguments enclosed in `( )` are optional, those enclosed in `[ ]` are required.                                       |
 
-| **Tip:**                                                                                                      |
-|---------------------------------------------------------------------------------------------------------------|
-| You can access a command listing in-game via the `/help` command.                                             |
+| **Tip:**                                                                                                              |
+|-----------------------------------------------------------------------------------------------------------------------|
+| You can access a command listing in-game via the `/help` command.                                                     |
 
 ***
 
 # [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
 
-| **/help**                                                                                                   | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Display all available commands.                                              |
-| **Usage**                      | `/help (page)`                                                               |
-| `(page)`                       | The page to retrieve.                                                        |
+| **/help**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Display all available commands.                                                      |
+| **Usage**                      | `/help (page)`                                                                       |
+| `(page)`                       | The page to retrieve.                                                                |
 
-| **/undo**                                                                                                   | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Undoes the last action (from history).                                       |
-| **Usage**                      | `/undo (times)`                                                              |
-| `(amount)`                     | Number of undoes to perform.                                                 |
+| **/undo**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Undoes the last action (from history).                                               |
+| **Usage**                      | `/undo (times)`                                                                      |
+| `(amount)`                     | Number of undoes to perform.                                                         |
 
-| **/redo**                                                                                                   | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Redoes the last action (from history).                                       |
-| **Usage**                      | `/redo (times)`                                                              |
-| `(amount)`                     | Number of redoes to perform.                                                 |
+| **/redo**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Redoes the last action (from history).                                               |
+| **Usage**                      | `/redo (times)`                                                                      |
+| `(amount)`                     | Number of redoes to perform.                                                         |
 
 ***
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
 
-| **/up**                                                                                                     | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Go upwards some distance.                                                    |
-| **Usage**                      | `/p [amount]`                                                                |
-| `[amount]`                     | Distance to go upwards.                                                      |
+| **/up**                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go upwards some distance.                                                            |
+| **Usage**                      | `/p [amount]`                                                                        |
+| `[amount]`                     | Distance to go upwards.                                                              |
 
 ***
 
 # [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
 
-| **/wand**                                                                                                   | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Get the wand item.                                                           |
-| **Usage**                      | `/wand [on/off]`                                                             |
-| `[on/off]`                     | Toggles on or off the wands functionality.                                   |
+| **/wand**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Get the wand item.                                                                   |
+| **Usage**                      | `/wand [on/off]`                                                                     |
+| `[on/off]`                     | Toggles on or off the wands functionality.                                           |
 
-| **/pos**                                                                                                    | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Set positions.                                                               |
-| **Usage**                      | `/pos [pos1/pos2..]`                                                         |
-| `[pos1]`                       | Coordinates to set the primary position to.                                  |
-| `[pos2..]`                     | Coordinates to add as secondary positions.                                   |
+| **/pos**                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Set positions.                                                                       |
+| **Usage**                      | `/pos [pos1/pos2..]`                                                                 |
+| `[pos1]`                       | Coordinates to set the primary position to.                                          |
+| `[pos2..]`                     | Coordinates to add as secondary positions.                                           |
 
 ***
 
@@ -117,47 +117,47 @@
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
 
-| **/brush [on/off] (block(,array)) (size)**                                                                  | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                     |
-| `[on/off]`                     | Toggles on or off the brush functionality.                                   |
-| `(block(,array))`              | The pattern of blocks to set. Ex: 1,2,3.                                     |
-| `(size)`                       | The size of the brush.                                                       |
+| **/brush [on/off] (block(,array)) (size)**                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                             |
+| `[on/off]`                     | Toggles on or off the brush functionality.                                           |
+| `(block(,array))`              | The pattern of blocks to set. Ex: 1,2,3.                                             |
+| `(size)`                       | The size of the brush.                                                               |
 
-| **/brush block [block(,array)]**                                                                            | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush block [block(,array)]`                                               |
-| `[block(,array)]`              | The pattern of blocks to set. Ex: 1,2,3.                                     |
+| **/brush block [block(,array)]**                                                                                    | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush block [block(,array)]`                                                       |
+| `[block(,array)]`              | The pattern of blocks to set. Ex: 1,2,3.                                             |
 
-| **/brush shape [shape]**                                                                                    | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush shape [shape]`                                                       |
-| `[shape]`                      | Set the shape of the brush.                                                  |
-| **Valid Shapes:**              | `[floor|cube|sphere|ring|pyramid|cone|cylinder|diamond|tree|snow|schem]`     |
+| **/brush shape [shape]**                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush shape [shape]`                                                               |
+| `[shape]`                      | Set the shape of the brush.                                                          |
+| `Valid Shapes:`                | ``[floor\|cube\|sphere\|ring\|pyramid\|cone\|cylinder\|diamond\|tree\|snow\|schem]`` |
 
-| **/size [size]**                                                                                            | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush size [size]`                                                         |
-| `[size]`                       | The size of the brush.                                                       |
+| **/size [size]**                                                                                                    | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush size [size]`                                                                 |
+| `[size]`                       | The size of the brush.                                                               |
 
-| **/brush height [height]**                                                                                  | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush height [height]`                                                     |
-| `[height]`                     | The height of the brush.                                                     |
+| **/brush height [height]**                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush height [height]`                                                             |
+| `[height]`                     | The height of the brush.                                                             |
 
-| **/brush hollow [true/false]**                                                                              | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush hollow [true/false]`                                                 |
-| `[true/false]`                 | Create hollow shapes instead.                                                |
+| **/brush hollow [true/false]**                                                                                      | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush hollow [true/false]`                                                         |
+| `[true/false]`                 | Create hollow shapes instead.                                                        |
 
-| **/brush replace [true/false]**                                                                             | |
-|-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Brushing commands.                                                           |
-| **Usage**                      | `/brush replace [true/false]`                                                |
-| `[true/false]`                 | Replaces only the block id the brush was used on.                            |
+| **/brush replace [true/false]**                                                                                     | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                   |
+| **Usage**                      | `/brush replace [true/false]`                                                        |
+| `[true/false]`                 | Replaces only the block id the brush was used on.                                    |
