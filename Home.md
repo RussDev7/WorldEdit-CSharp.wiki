@@ -10,62 +10,62 @@
 
 ***
 
-| **Note:**                                                                       |
-|---------------------------------------------------------------------------------|
-| Arguments enclosed in `( )` are optional, those enclosed in `[ ]` are required. |
+| **Note:**                                                                                                     |
+|---------------------------------------------------------------------------------------------------------------|
+| Arguments enclosed in `( )` are optional, those enclosed in `[ ]` are required.                               |
 
-| **Tip:**                                                                        |
-|---------------------------------------------------------------------------------|
-| You can access a command listing in-game via the `/help` command.               |
+| **Tip:**                                                                                                      |
+|---------------------------------------------------------------------------------------------------------------|
+| You can access a command listing in-game via the `/help` command.                                             |
 
 ***
 
 # [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
 
-| **/help**       |                                               |
-|-----------------|-----------------------------------------------|
-| **Description** | Display all available commands.               |
-| **Usage**       | `/help (page)`                                |
-| `(page)`        | The page to retrieve.                         |
+| **/help**                                                                                                   | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Display all available commands.                                              |
+| **Usage**                      | `/help (page)`                                                               |
+| `(page)`                       | The page to retrieve.                                                        |
 
-| **/undo**       |                                               |
-|-----------------|-----------------------------------------------|
-| **Description** | Undoes the last action (from history).        |
-| **Usage**       | `/undo (times)`                               |
-| `(amount)`      | Number of undoes to perform.                  |
+| **/undo**                                                                                                   | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Undoes the last action (from history).                                       |
+| **Usage**                      | `/undo (times)`                                                              |
+| `(amount)`                     | Number of undoes to perform.                                                 |
 
-| **/redo**       |                                               |
-|-----------------|-----------------------------------------------|
-| **Description** | Redoes the last action (from history).        |
-| **Usage**       | `/redo (times)`                               |
-| `(amount)`      | Number of redoes to perform.                  |
+| **/redo**                                                                                                   | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Redoes the last action (from history).                                       |
+| **Usage**                      | `/redo (times)`                                                              |
+| `(amount)`                     | Number of redoes to perform.                                                 |
 
 ***
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
 
-| **/up**         |                                               |
-|-----------------|-----------------------------------------------|
-| **Description** | Go upwards some distance.                     |
-| **Usage**       | `/p [amount]`                                 |
-| `[amount]`      | Distance to go upwards.                       |
+| **/up**                                                                                                     | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go upwards some distance.                                                    |
+| **Usage**                      | `/p [amount]`                                                                |
+| `[amount]`                     | Distance to go upwards.                                                      |
 
 ***
 
 # [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
 
-| **/wand**       |                                               |
-|-----------------|-----------------------------------------------|
-| **Description** | Go upwards some distance.                     |
-| **Usage**       | `/wand [on/off]`                              |
-| `[on/off]`      | Toggles on or off the wands functionality.    |
+| **/wand**                                                                                                   | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go upwards some distance.                                                    |
+| **Usage**                      | `/wand [on/off]`                                                             |
+| `[on/off]`                     | Toggles on or off the wands functionality.                                   |
 
-| **/pos**        |                                               |
-|-----------------|-----------------------------------------------|
-| **Description** | Set positions.                                |
-| **Usage**       | `/pos [pos1/pos2..]`                          |
-| `[pos1]`        | Coordinates to set the primary position to.   |
-| `[pos2..]`      | Coordinates to add as secondary positions.    |
+| **/pos**                                                                                                    | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Set positions.                                                               |
+| **Usage**                      | `/pos [pos1/pos2..]`                                                         |
+| `[pos1]`                       | Coordinates to set the primary position to.                                  |
+| `[pos2..]`                     | Coordinates to add as secondary positions.                                   |
 
 ***
 
@@ -116,6 +116,13 @@
 ***
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
+
+| **/brush [on/off] (block(,array)) (size)**                                                                  | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Set positions.                                                               |
+| **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                     |
+| `[on/off]`                     | Coordinates to set the primary position to.                                  |
+| `(block(,array))`              | Coordinates to add as secondary positions.                                   |
 
 /brush [on/off] (block(,array)) (size)
 /brush block [block(,array)]
