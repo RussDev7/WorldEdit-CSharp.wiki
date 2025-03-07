@@ -56,7 +56,7 @@
 
 | **/wand**                                                                                                   | |
 |-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Go upwards some distance.                                                    |
+| **Description**                | Get the wand item.                                                           |
 | **Usage**                      | `/wand [on/off]`                                                             |
 | `[on/off]`                     | Toggles on or off the wands functionality.                                   |
 
@@ -119,16 +119,45 @@
 
 | **/brush [on/off] (block(,array)) (size)**                                                                  | |
 |-------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Set positions.                                                               |
+| **Description**                | Brushing commands.                                                           |
 | **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                     |
 | `[on/off]`                     | Toggles on or off the brush functionality.                                   |
 | `(block(,array))`              | The pattern of blocks to set. Ex: 1,2,3.                                     |
 | `(size)`                       | The size of the brush.                                                       |
 
-/brush [on/off] (block(,array)) (size)
-/brush block [block(,array)]
-/brush shape [shape]
-/brush size [size]
-/brush height [height]
-/brush hollow [true/false]
-/brush replace [true/false]
+| **/brush block [block(,array)]**                                                                            | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                           |
+| **Usage**                      | `/brush block [block(,array)]`                                               |
+| `[block(,array)]`              | The pattern of blocks to set. Ex: 1,2,3.                                     |
+
+| **/brush shape [shape]**                                                                                    | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                           |
+| **Usage**                      | `/brush shape [shape]`                                                       |
+| `[shape]`                      | Set the shape of the brush.                                                  |
+| **Valid Shapes:**              | [floor|cube|sphere|ring|pyramid|cone|cylinder|diamond|tree|snow|schem]       |
+
+| **/size [size]**                                                                                            | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                           |
+| **Usage**                      | `/brush size [size]`                                                         |
+| `[size]`                       | The size of the brush.                                                       |
+
+| **/brush height [height]**                                                                                  | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                           |
+| **Usage**                      | `/brush height [height]`                                                     |
+| `[height]`                     | The height of the brush.                                                     |
+
+| **/brush hollow [true/false]**                                                                              | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                           |
+| **Usage**                      | `/brush hollow [true/false]`                                                 |
+| `[true/false]`                 | Create hollow shapes instead.                                                |
+
+| **/brush replace [true/false]**                                                                             | |
+|-------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                           |
+| **Usage**                      | `/brush replace [true/false]`                                                |
+| `[true/false]`                 | Replaces only the block id the brush was used on.                            |
