@@ -1,16 +1,56 @@
-# Welcome to the WorldEdit-CSharp wiki!
+# Commands
 
-# [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
-/help
-/undo
-/redo
+* [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
+* [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
+* [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
+* [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
+* [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
+* [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
+* [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
+
+***
+
+| **Note:**                                                                       |
+|---------------------------------------------------------------------------------|
+| Arguments enclosed in `( )` are optional, those enclosed in `[ ]` are required. |
+
+| **Tip:**                                                                        |
+|---------------------------------------------------------------------------------|
+| You can access a command listing in-game via the `/help` command.               |
+
+***
+
+# [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
+| **/help**       |                                               |
+|-----------------|-----------------------------------------------|
+| **Description** | Display all available commands.               |
+| **Usage**       | `/help (page)`                                |
+| `(page)`        | The page to retrieve.                         |
+
+| **/undo**       |                                               |
+|-----------------|-----------------------------------------------|
+| **Description** | Undoes the last action (from history).        |
+| **Usage**       | `/undo (times)`                               |
+| `(amount)`      | Number of undoes to perform.                  |
+
+| **/redo**       |                                               |
+|-----------------|-----------------------------------------------|
+| **Description** | Redoes the last action (from history).        |
+| **Usage**       | `/redo (times)`                               |
+| `(amount)`      | Number of redoes to perform.                  |
+
+***
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
 /up
 
+***
+
 # [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
 /wand
 /pos
+
+***
 
 # [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
 /set
@@ -29,6 +69,8 @@
 /forest
 /tree
 
+***
+
 # [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
 /floor
 /cube
@@ -40,6 +82,8 @@
 /ring
 /ringarray
 
+***
+
 # [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
 /schem
 /copy
@@ -48,6 +92,8 @@
 /rotate
 /flip
 /clearclipboard
+
+***
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
 /brush [on/off] (block(,array)) (size)
