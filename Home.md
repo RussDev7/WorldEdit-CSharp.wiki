@@ -136,7 +136,7 @@
 | **Description**                | Brushing commands.                                                           |
 | **Usage**                      | `/brush shape [shape]`                                                       |
 | `[shape]`                      | Set the shape of the brush.                                                  |
-| **Valid Shapes:**              | [floor|cube|sphere|ring|pyramid|cone|cylinder|diamond|tree|snow|schem]       |
+| **Valid Shapes:**              | `[floor|cube|sphere|ring|pyramid|cone|cylinder|diamond|tree|snow|schem]`     |
 
 | **/size [size]**                                                                                            | |
 |-------------------------------------------------------------------------------------------------------------|-|
