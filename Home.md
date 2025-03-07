@@ -121,8 +121,9 @@
 |-------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Set positions.                                                               |
 | **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                     |
-| `[on/off]`                     | Coordinates to set the primary position to.                                  |
-| `(block(,array))`              | Coordinates to add as secondary positions.                                   |
+| `[on/off]`                     | Toggles on or off the brush functionality.                                   |
+| `(block(,array))`              | The pattern of blocks to set. Ex: 1,2,3.                                     |
+| `(size)`                       | The size of the brush.                                                       |
 
 /brush [on/off] (block(,array)) (size)
 /brush block [block(,array)]
