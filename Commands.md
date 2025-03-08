@@ -71,44 +71,228 @@
 
 # [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
 
-/set
-/line
-/replace
-/allexcept [source block(,array)] (to block(,array))
-/walls
-/smooth
-/stack
-/spell [words(@linebreak)/(/paste)] [block(,array)] (flip) (rotate)
-/hollow
-/fill
-/wrap [replace block(,array)] (exclude surface)
-/matrix [radius] [spacing] (snow) (defualt(,array))
-/snow
-/forest
-/tree
+| **/set**                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Sets all the blocks in the region.                                                   |
+| **Usage**                      | `/set [block(,array)] (hollow)`                                                      |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `(hollow)`                     | Generate a hollow shape.                                                             |
+
+| **/line**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Draws line segments between two positions.                                           |
+| **Usage**                      | `/line [block(,array)] (thickness)`                                                  |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `(thickness)`                  | The thickness of the line.                                                           |
+
+| **/replace**                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Replace all blocks in the selection with another.                                    |
+| **Usage**                      | `/replace [source block] [block(,array)]`                                            |
+| `[source block]`               | The mask representing blocks to replace.                                             |
+| `[block(,array)]`              | The pattern of blocks to replace with.                                               |
+
+| **/allexcept**                                                                                                      | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Replace all blocks except a desired block pattern.                                   |
+| **Usage**                      | `/replace [source block] [block(,array)]`                                            |
+| `[source block(,array)]`       | The mask pattern representing blocks to exclude.                                     |
+| `(to block(,array))`           | The pattern of blocks to replace with.                                               |
+
+| **/walls**                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Build the four sides of the selection.                                               |
+| **Usage**                      | `/walls [block(,array)]`                                                             |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+
+| **/smooth**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Smooth the elevation in the selection.                                               |
+| **Usage**                      | `/smooth (iterations)`                                                               |
+| `(iterations)`                 | # of iterations to perform.                                                          |
+
+| **/stack**                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Repeat the contents of the selection.                                                |
+| **Usage**                      | `/stack [amount]`                                                                    |
+| `[amount]`                     | # of copies to stack.                                                                |
+
+| **/spell**                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Draws a text made of blocks relative to position 1.                                  |
+| **Usage**                      | `/spell [words(@linebreak)/(/paste)] [block(,array)] (flip) (rotate)`                |
+| `[words(@linebreak)/(/paste)]` | The text to be interpreted. Use `@` for a line break. Use `/paste` to use clipboard. |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `(flip)`                       | Flip the text across the origin.                                                     |
+| `(rotate)`                     | Rotates the text across the origin axis.                                             |
+
+| **/hollow**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Hollows out the object contained in this selection.                                  |
+| **Usage**                      | `/hollow (block(,array)) (thickness)`                                                |
+| `(block(,array))`              | The pattern of blocks to replace the hollowed area with.                             |
+| `(thickness)`                  | The thickness of the line.                                                           |
+
+| **/fill**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Fills only the inner-most blocks of an object contained in this selection.           |
+| **Usage**                      | `/fill [block(,array)]`                                                              |
+| `(block(,array))`              | The pattern of blocks to replace the hollow area with.                               |
+
+| **/wrap**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Fills only the outer-most air blocks of an object contained in this selection.       |
+| **Usage**                      | `/wrap [replace block(,array)] (exclude surface)`                                    |
+| `[replace block(,array)]`      | The pattern of blocks to wrap the area with.                                         |
+| `(exclude surface)`            | Exclude the surface from being wrapped.                                              |
+
+| **/matrix**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Places your clipboard spaced out in intervals.                                       |
+| **Usage**                      | `/matrix [radius] [spacing] (snow) (default(,array))`                                |
+| `[radius]`                     | The radius around position 1 to iterate the clipboard.                               |
+| `[spacing]`                    | The space to separate each clipboard by.                                             |
+| `(snow)`                       | Place the clipboard on ground level.                                                 |
+| `(default(,array))`            | The pattern of blocks to replace the clipboard with.                                 |
+
+| **/snow**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Places a pattern of blocks on ground level around position 1.                        |
+| **Usage**                      | `/snow [block(,array)] [radius]`                                                     |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radius]`                     | The radius around position 1 to place blocks.                                        |
+
+| **/forest**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Make a forest within the region.                                                     |
+| **Usage**                      | `/forest [density] (max height)`                                                     |
+| `[density]`                    | The density of the forest.                                                           |
+| `(max height)`                 | The max tree height.                                                                 |
+
+| **/tree**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Make a tree at position 1.                                                           |
+| **Usage**                      | `/tree (max height)`                                                                 |
+| `(max height)`                 | The max tree height.                                                                 |
 
 ***
 
 # [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
 
-/floor
-/cube
-/sphere
-/pyramid
-/cone
-/cylinder
-/diamond
-/ring
-/ringarray
+| **/floor**                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled floor.                                                                |
+| **Usage**                      | `/floor [block(,array)] [radius] (hollow)`                                           |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radius]`                     | The radius of the floor.                                                             |
+| `(hollow)`                     | Make a hollow floor.                                                                 |
+
+| **/cube**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled cube.                                                                 |
+| **Usage**                      | `/cube [block(,array)] [radii] (hollow)`                                             |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radii]`                      | The radii of the cube.                                                               |
+| `(hollow)`                     | Make a hollow cube.                                                                  |
+
+| **/sphere**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled sphere.                                                               |
+| **Usage**                      | `/sphere [block(,array)] [radii] (height) (hollow)`                                  |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radii]`                      | The radii of the sphere.                                                             |
+| `(height)`                     | The height of the sphere.                                                            |
+| `(hollow)`                     | Make a hollow sphere.                                                                |
+
+| **/pyramid**                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled pryamid.                                                              |
+| **Usage**                      | `/pyramid [block(,array)] [size] (hollow)`                                           |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[size]`                       | The size of the pyramid.                                                             |
+| `(hollow)`                     | Make a hollow pyramid.                                                               |
+
+| **/cone**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled cone.                                                                 |
+| **Usage**                      | `/cone [block(,array)] [radii] [height] (hollow)`                                    |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radii]`                      | The radii of the cone.                                                               |
+| `[height]`                     | The height of the cone.                                                              |
+| `(hollow)`                     | Make a hollow cone.                                                                  |
+
+| **/cylinder**                                                                                                       | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled cylinder.                                                             |
+| **Usage**                      | `/cylinder [block(,array)] [radii] [height] (hollow)`                                |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radii]`                      | The radii of the cylinder.                                                           |
+| `[height]`                     | The height of the cylinder.                                                          |
+| `(hollow)`                     | Make a hollow cylinder.                                                              |
+
+| **/diamond**                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled diamond.                                                              |
+| **Usage**                      | `/diamond [r block(,array)] [radii] (hollow) (squared)`                              |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radii]`                      | The radii of the diamond.                                                            |
+| `(hollow)`                     | Make a hollow diamond.                                                               |
+| `(squared)`                    | Make a squared diamond.                                                              |
+
+| **/ring**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled ring.                                                                 |
+| **Usage**                      | `/ring [block(,array)] [radius] (hollow)`                                            |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[radius]`                     | The radius of the ring.                                                              |
+| `(hollow)`                     | Make a hollow ring.                                                                  |
+
+| **/ringarray**                                                                                                      | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a hollowed ring at evenly spaced intervals.                                    |
+| **Usage**                      | `/ringarray [block(,array)] [amount] [space]`                                        |
+| `[block(,array)]`              | The pattern of blocks to set.                                                        |
+| `[amount]`                     | The amount of rings to generate.                                                     |
+| `[space]`                      | The space between consecutive rings.                                                 |
 
 ***
 
 # [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
 
-/schem
-/copy
-/cut
-/paste
+| **/schem save**                                                                                                     | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Save your clipboard into a schematic file.                                           |
+| **Usage**                      | `/schem [save]`                                                                      |
+
+| **/schem load**                                                                                                     | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Load a schematic into your clipboard.                                                |
+| **Usage**                      | `/schem [load]`                                                                      |
+
+| **/copy**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Copy the selection to the clipboard.                                                 |
+| **Usage**                      | `/copy`                                                                              |
+
+| **/cut**                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Cut the selection to the clipboard.                                                  |
+| **Usage**                      | `/cut`                                                                               |
+
+| **/paste**                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Paste the clipboard’s contents.                                                      |
+| **Usage**                      | `/paste`                                                                             |
+
+| **/rotate**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Rotate the contents of the clipboard.                                                |
+| **Usage**                      | `/rotate (rotateY) (rotateX) (rotateZ)`                                              |
+| `(rotateY)`                    | Amount to rotate on the y-axis.                                                      |
+| `(rotateX)`                    | Amount to rotate on the x-axis.                                                      |
+| `(rotateZ)`                    | Amount to rotate on the z-axis.                                                      |
+| `Valid Rotations:`             | ``[0\|-0\|90\|-90\|180\|-180\|240\|-240\|360\|-360]``                                |
+
 /rotate
 /flip
 /clearclipboard
