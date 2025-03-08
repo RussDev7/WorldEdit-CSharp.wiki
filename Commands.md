@@ -1,12 +1,12 @@
 # Commands
 
-* [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
-* [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
-* [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
-* [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
-* [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
-* [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
-* [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
+* [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#general-commands)
+* [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
+* [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#selection-commands)
+* [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#region-commands)
+* [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#generation-commands)
+* [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#schematic-and-clipboard-commands)
+* [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
 
 ***
 
@@ -20,7 +20,7 @@
 
 ***
 
-# [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#general-commands)
+# [General Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#general-commands)
 
 | **/help**                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------|-|
@@ -42,7 +42,7 @@
 
 ***
 
-# [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#navigation-commands)
+# [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
 
 | **/up**                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------|-|
@@ -52,7 +52,7 @@
 
 ***
 
-# [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#selection-commands)
+# [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#selection-commands)
 
 | **/wand**                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------|-|
@@ -69,7 +69,7 @@
 
 ***
 
-# [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#region-commands)
+# [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#region-commands)
 
 | **/set**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------|-|
@@ -177,7 +177,7 @@
 
 ***
 
-# [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#generation-commands)
+# [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#generation-commands)
 
 | **/floor**                                                                                                          | |
 |---------------------------------------------------------------------------------------------------------------------|-|
@@ -257,7 +257,7 @@
 
 ***
 
-# [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#schematic-and-clipboard-commands)
+# [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#schematic-and-clipboard-commands)
 
 | **/schem save**                                                                                                     | |
 |---------------------------------------------------------------------------------------------------------------------|-|
@@ -307,7 +307,7 @@
 
 ***
 
-# [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki#brush-commands)
+# [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
 
 | **/brush [on/off] (block(,array)) (size)**                                                                          | |
 |---------------------------------------------------------------------------------------------------------------------|-|
