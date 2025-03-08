@@ -293,9 +293,17 @@
 | `(rotateZ)`                    | Amount to rotate on the z-axis.                                                      |
 | `Valid Rotations:`             | ``[0\|-0\|90\|-90\|180\|-180\|240\|-240\|360\|-360]``                                |
 
-/rotate
-/flip
-/clearclipboard
+| **/flip**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Flip the contents of the clipboard across the origin.                                |
+| **Usage**                      | `/flip (direction)`                                                                  |
+| `(direction)`                  | The direction to flip, defaults to look direction.                                   |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                               |
+
+| **/clearclipboard**                                                                                                 | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Clear your clipboard.                                                                |
+| **Usage**                      | `/clearclipboard`                                                                    |
 
 ***
 
