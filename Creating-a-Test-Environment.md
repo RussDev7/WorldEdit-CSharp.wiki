@@ -104,13 +104,13 @@ When you make changes to the source code and wish to reupload it into the game, 
 Bellow are some Tweaks that are aimed at making testing and developing much easier.
 
 | **Enable the chat in offline games:**                                                                                                   | |
-|-------------------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------------------------------------------------------------------------------------------------------------|-|
 | Action:   | Remove if statement parameters `else if (this._game.IsOnlineGame && !this.IsChatting && controllerMapping.TextChat.Released)` |
 | Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnPlayerInput()`                                                                               |
 | Remove:   | `this._game.IsOnlineGame &&`                                                                                                  |
 
 | **Increase placement range:**                                                                                                           | |
-|-------------------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------------------------------------------------------------------------------------------------------------|-|
 | Action:   | Change float value from 5 -> 420 (any range you want)                                                                         |
 | Location: | `DNA.CastleMinerZ.UI.InGameHUD.DoConstructionModeUpdate()`                                                                    |
 | Example:  | See below:                                                                                                                    |
@@ -120,7 +120,7 @@ this.ConstructionProbe.Init(translation, Vector3.Add(translation, Vector3.Multip
 ```
 
 | **Display the targeted block name and id:**                                                                                             | |
-|-------------------------------------------------------------------------------------------------------------------------------------------|
+|-----------------------------------------------------------------------------------------------------------------------------------------|-|
 | Action:   | Replace if statement contents: `if (this.ConstructionProbe.AbleToBuild && this.PlayerInventory.ActiveInventoryItem != null)`  |
 | Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnDraw()`                                                                                      |
 | Code:     | See below:                                                                                                                    |
