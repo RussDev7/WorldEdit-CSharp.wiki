@@ -1,3 +1,12 @@
+# Getting Around
+
+First, let’s figure out how you can get around quickly.
+
+1. Look at a block not too far away and type `/jump`
+2. Stand under a tree and type `/ascend`
+3. While on top of the tree, type `/descend`
+4. Stand behind a tree trunk, look straight ahead, make sure there’s room on the other side, and type `/thru`
+
 # Making Selections
 
 A cuboid is a 3D rectangular area. In WorldEdit, you define a selection by marking two opposite corners of the cuboid.
