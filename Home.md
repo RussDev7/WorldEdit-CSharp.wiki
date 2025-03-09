@@ -20,4 +20,5 @@ Please check out their project as well as they deserve the credit.
 
 ## Links
 
+* [Minecraft WorldEdit](https://github.com/EngineHub/WorldEdit)
 * [Source Code](https://github.com/RussDev7/WorldEdit-CSharp)
