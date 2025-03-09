@@ -53,8 +53,6 @@ A cuboid is a 3D rectangular area. In WorldEdit, you define a selection by marki
 
 ![cuboid](https://github.com/user-attachments/assets/cc191c91-1576-4281-ad46-8d38c9cd529e)
 
-_([image source](https://worldedit.enginehub.org/en/latest/quickstart/#making-selections))_
-
 You can mark the two points using different methods:
 
 1. **Using a selection tool** – Left-click one block and right-click another while holding a selection tool. (Use `/wand` to get one.)
