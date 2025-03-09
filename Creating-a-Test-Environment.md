@@ -61,13 +61,41 @@ The reason CastleMinerZ was used for this test environment was due a couple of k
 2. Secondly, the game is built 100% in XNA .NET Framework. This means the entire games code is un-obfuscated and can be edited entirely in a CSharp decompiler such as [DnSpy](https://github.com/dnSpyEx/dnSpy/).
 
 ## Disclaimer!
-By by no means is this post aimed at promoting "modding" or "hacking" to where the online player experiences are effected. Rather providing information aimed at giving mod developers, contributors, and enthusiasts of WorldEditCSharp an easy environment to experiment with the project.
+_By by no means is this post aimed at promoting "modding" or "hacking" to where the online player experiences are effected. Rather providing information aimed at giving mod developers, contributors, and enthusiasts of WorldEditCSharp an easy environment to experiment with the project._
 
 # How To Import The Code?
+
+1. You need to first own the game [CastleMinerZ on Steam](https://store.steampowered.com/app/253430/CastleMiner_Z/).
+2. Download the projects [Source Code](https://github.com/RussDev7/WorldEdit-CSharp).
+3. Download [DnSpy](https://github.com/dnSpyEx/dnSpy/).
+4. Launch DnSpy and open the games executable. (`File > Open`)
+    * Games Default Location:_ `C:\Program Files (x86)\Steam\steamapps\common\CastleMiner Z`
+5. Navigate to `CastleMinerZ > DNA.CastleMinerZ.UI > PlainChatInputScreen > _textEditControl_EnterPressed`
+6. Right click the code and click Edit Method.
+7. Paste in all of the contents from `WE_Example.cs`.
+8. Click the green `C#` _(Add Source Code)_ button from the bottom and upload `WorldEdit.cs`.
+9. Remove the following code from the bottom of the window and click compile.
+```csharp
+/// <summary>
+/// REMOVE THIS IN TESTING!
+/// </summary>
+// Add constructors to evade compiling errors.
+private readonly CastleMinerZGame _game = CastleMinerZGame.Instance;
+public TextEditControl _textEditControl = new TextEditControl();
+public PlainChatInputScreen(bool drawBehind) : base(drawBehind)
+{
+}
+/// <summary>
+/// END OF REMOVAL.
+/// </summary>
+```
+10. Finally click the save all icon from the top (or `File > Save All`) and click 'ok'.
 
 ![DnSpyMethodEditing](https://github.com/user-attachments/assets/ea0761fc-e78d-4dc3-ad57-4e618ae5eaf4)
 
 # Made Edits? Quickly Revert!
+
+When you make changes to the source code and wish to reupload it into the game, you can either restore a copy of the games executable, or simply click the undo button once within DnSpy (or use `ctrl+z`). 
 
 ![DnSpyMethodRestoring](https://github.com/user-attachments/assets/6b52f474-3a79-4c8c-921c-59894f3d59dd)
 
@@ -75,17 +103,29 @@ By by no means is this post aimed at promoting "modding" or "hacking" to where t
 
 Bellow are some Tweaks that are aimed at making testing and developing much easier.
 
-// Increase placement range.
-// Change value from 5 -> 420:
-// Location: DNA.CastleMinerZ.UI.InGameHUD.DoConstructionModeUpdate().
-this.ConstructionProbe.Init(translation, Vector3.Add(translation, Vector3.Multiply(localToWorld.Forward, 420f)), this.PlayerInventory.ActiveInventoryItem.ItemClass.IsMeleeWeapon);
+| **Enable the chat in offline games:**                                                                                                   | |
+|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Action:   | Remove if statement parameters `else if (this._game.IsOnlineGame && !this.IsChatting && controllerMapping.TextChat.Released)` |
+| Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnPlayerInput()`                                                                               |
+| Remove:   | `this._game.IsOnlineGame &&`                                                                                                  |
 
-// Display the targeted block name and id.
-// Replace the existing text within the if statement "if (this.ConstructionProbe.AbleToBuild && this.PlayerInventory.ActiveInventoryItem != null)":
-// Location: DNA.CastleMinerZ.UI.InGameHUD.OnDraw()
+| **Increase placement range:**                                                                                                           | |
+|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Action:   | Change float value from 5 -> 420 (any range you want)                                                                         |
+| Location: | `DNA.CastleMinerZ.UI.InGameHUD.DoConstructionModeUpdate()`                                                                    |
+| Example:  | See below:                                                                                                                    |
+
+```csharp
+this.ConstructionProbe.Init(translation, Vector3.Add(translation, Vector3.Multiply(localToWorld.Forward, 420f)), this.PlayerInventory.ActiveInventoryItem.ItemClass.IsMeleeWeapon);
+```
+
+| **Display the targeted block name and id:**                                                                                             | |
+|-------------------------------------------------------------------------------------------------------------------------------------------|
+| Action:   | Replace if statement contents: `if (this.ConstructionProbe.AbleToBuild && this.PlayerInventory.ActiveInventoryItem != null)`  |
+| Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnDraw()`                                                                                      |
+| Code:     | See below:                                                                                                                    |
+
+```csharp
 DNA.CastleMinerZ.Terrain.BlockType blockType = DNA.CastleMinerZ.Terrain.BlockType.GetType(InGameHUD.GetBlock(this.ConstructionProbe._worldIndex));
 spriteBatch.DrawString(this._game._medFont, blockType.Name + " (" + ((int)blockType._type).ToString() + ")", new Vector2((float)rectangle.Right - (this._game._medFont.MeasureString(blockType.Name).X + 45f) * Screen.Adjuster.ScaleFactor.Y, (float)(this._game._medFont.LineSpacing * 4) * Screen.Adjuster.ScaleFactor.Y), CMZColors.MenuAqua * 0.75f, 0f, Vector2.Zero, Screen.Adjuster.ScaleFactor.Y, SpriteEffects.None, 0f);
-
-// Enable the chat in offline games.
-// Remove the text "this._game.IsOnlineGame &&" within the if statement "else if (this._game.IsOnlineGame && !this.IsChatting && controllerMapping.TextChat.Released)":
-// Location: DNA.CastleMinerZ.UI.InGameHUD.OnPlayerInput()
+```
