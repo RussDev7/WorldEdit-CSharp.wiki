@@ -89,4 +89,4 @@ Let’s undo your changes!
 ***
 
 # Continuing on…
-Checkout out the rest of the [docs](https://github.com/RussDev7/WorldEdit-CSharp/wiki/).
+Checkout out the rest of the [docs](https://github.com/RussDev7/WorldEdit-CSharp/wiki/1.-WorldEdit-CSharp-Documentation).
