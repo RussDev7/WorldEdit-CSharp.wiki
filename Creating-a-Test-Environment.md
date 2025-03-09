@@ -63,6 +63,8 @@ The reason CastleMinerZ was used for this test environment was due a couple of k
 ## Disclaimer!
 _By by no means is this post aimed at promoting "modding" or "hacking" to where the online player experiences are effected. Rather providing information aimed at giving mod developers, contributors, and enthusiasts of WorldEditCSharp an easy environment to experiment with the project._
 
+***
+
 # How To Import The Code?
 
 1. You need to first own the game [CastleMinerZ on Steam](https://store.steampowered.com/app/253430/CastleMiner_Z/).
@@ -93,11 +95,15 @@ public PlainChatInputScreen(bool drawBehind) : base(drawBehind)
 
 ![DnSpyMethodEditing](https://github.com/user-attachments/assets/ea0761fc-e78d-4dc3-ad57-4e618ae5eaf4)
 
+***
+
 # Made Edits? Quickly Revert!
 
 When you make changes to the source code and wish to reupload it into the game, you can either restore a copy of the games executable, or simply click the undo button once within DnSpy (or use `ctrl+z`). 
 
 ![DnSpyMethodRestoring](https://github.com/user-attachments/assets/6b52f474-3a79-4c8c-921c-59894f3d59dd)
+
+***
 
 # Quality of Life Tweaks
 
