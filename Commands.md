@@ -236,11 +236,11 @@
 | **/sphere**                                                                                                         | |
 |---------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Makes a filled sphere.                                                               |
-| **Usage**                      | `/sphere [block(,array)] [radii] (height) (hollow)`                                  |
+| **Usage**                      | `/sphere [block(,array)] [radii] (hollow) (height)`                                  |
 | `[block(,array)]`              | The pattern of blocks to set.                                                        |
 | `[radii]`                      | The radii of the sphere.                                                             |
-| `(height)`                     | The height of the sphere.                                                            |
 | `(hollow)`                     | Make a hollow sphere.                                                                |
+| `(height)`                     | The height of the sphere.                                                            |
 
 | **/pyramid**                                                                                                        | |
 |---------------------------------------------------------------------------------------------------------------------|-|
