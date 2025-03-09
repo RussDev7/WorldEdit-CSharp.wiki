@@ -14,8 +14,8 @@ Please check out their project as well as they deserve the credit.
 
 ## Documentation
 
-* [Quick Start](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Quick-Start)
 * [Deployment & Test Environment](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Deployment-&-Test-Environment)
+* [Quick Start](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Quick-Start)
 * [Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands)
 
 ## Links
