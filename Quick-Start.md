@@ -47,7 +47,7 @@ This project was designed to be as deployable as possible and to be ready to go 
 
 ***
 
-## Making Selections
+# Making Selections
 
 A cuboid is a 3D rectangular area. In WorldEdit, you define a selection by marking two opposite corners of the cuboid.
 
@@ -62,6 +62,8 @@ You can mark the two points using different methods:
 
 **Try It!** Select a 15×15×15 area and move to the next step.
 
+***
+
 # Doing things with the selection
 
 1. Set the entire thing to bedrock: `/set 14`
@@ -75,6 +77,8 @@ You can mark the two points using different methods:
 Let’s undo your changes!
 * Undo 7 times: `/undo 7`
 
+***
+
 # Playing with brushes
 
 1. Turn on a stone brush of radius 5: `/brush on 6 5`
@@ -83,6 +87,8 @@ Let’s undo your changes!
 4. Instead of placing stone, let’s place wall blocks: `/brush block 22,23,24,25`
 5. Right click more areas.
 6. Disable the brush: `/brush off`
+
+***
 
 # Continuing on…
 Checkout out the rest of the [docs](https://github.com/RussDev7/WorldEdit-CSharp/wiki/).
