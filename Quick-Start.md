@@ -1,6 +1,4 @@
-# Quick Start
-
-## First things first
+# First things first
 This project was designed to be as deployable as possible and to be ready to go right out of the box! That being said, it's important you pay close attention and change the following entrees within the `WorldEdit.cs` class to work around your game or project!
 
 #### Class Definitions:
@@ -64,7 +62,7 @@ You can mark the two points using different methods:
 
 **Try It!** Select a 15×15×15 area and move to the next step.
 
-## Doing things with the selection
+# Doing things with the selection
 
 1. Set the entire thing to bedrock: `/set 14`
 2. Set the entire thing to stone: `/set 6`
@@ -77,7 +75,7 @@ You can mark the two points using different methods:
 Let’s undo your changes!
 * Undo 7 times: `/undo 7`
 
-## Playing with brushes
+# Playing with brushes
 
 1. Turn on a stone brush of radius 5: `/brush on 6 5`
 2. Aim at ground not near you and right click to place large stone spheres.
@@ -86,5 +84,5 @@ Let’s undo your changes!
 5. Right click more areas.
 6. Disable the brush: `/brush off`
 
-## Continuing on…
+# Continuing on…
 Checkout out the rest of the [docs](https://github.com/RussDev7/WorldEdit-CSharp/wiki/).
