@@ -76,3 +76,15 @@ You can mark the two points using different methods:
 
 Let’s undo your changes!
 * Undo 7 times: `/undo 7`
+
+## Playing with brushes
+
+1. Turn on a stone brush of radius 5: `/brush on 6 5`
+2. Aim at ground not near you and right click to place large stone spheres.
+3. Make it so the brush only affects clicked blocks: `/brush replace true`
+4. Instead of placing stone, let’s place wall blocks: `/brush block 22,23,24,25`
+5. Right click more areas.
+6. Disable the brush: `/brush off`
+
+## Continuing on…
+Checkout out the rest of the [docs](https://github.com/RussDev7/WorldEdit-CSharp/wiki/).
