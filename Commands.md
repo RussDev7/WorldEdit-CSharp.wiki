@@ -44,11 +44,44 @@
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
 
+| **/ascend**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go up a floor.                                                                       |
+| **Usage**                      | `/ascend (levels)`                                                                   |
+| `(levels)`                     | # of levels to ascend.                                                               |
+
+| **/descend**                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go down a floor.                                                                     |
+| **Usage**                      | `/descend (levels)`                                                                  |
+| `(levels)`                     | # of levels to descend.                                                              |
+
+| **/ceil**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go to the ceiling.                                                                   |
+| **Usage**                      | `/ceil`                                                                              |
+
+| **/thru**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Pass through walls.                                                                  |
+| **Usage**                      | `/thru`                                                                              |
+
+| **/jump**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Teleport to the cursors location.                                                    |
+| **Usage**                      | `/jump`                                                                              |
+
 | **/up**                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go upwards some distance.                                                            |
 | **Usage**                      | `/up [amount]`                                                                       |
 | `[amount]`                     | Distance to go upwards.                                                              |
+
+| **/down**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Go downwards some distance.                                                          |
+| **Usage**                      | `/down [amount]`                                                                     |
+| `[amount]`                     | Distance to go downwards.                                                            |
 
 ***
 
