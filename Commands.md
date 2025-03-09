@@ -44,6 +44,11 @@
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
 
+| **/unstuck**                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Escape from being stuck inside a block.                                              |
+| **Usage**                      | `/unstuck`                                                                           |
+
 | **/ascend**                                                                                                         | |
 |---------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go up a floor.                                                                       |
