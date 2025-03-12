@@ -6,6 +6,7 @@
 * [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#region-commands)
 * [Generation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#generation-commands)
 * [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#schematic-and-clipboard-commands)
+* [Tool Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#tool-commands)
 * [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
 
 ***
@@ -343,11 +344,30 @@
 | **Description**                | Clear your clipboard.                                                                               |
 | **Usage**                      | `/clearclipboard`                                                                                   |
 
+
+***
+
+# [Tool Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#tool-commands)
+
+| **/tool**                                                                                                                          | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Binds a tool to the item in your hand.                                                              |
+| **Usage**                      | `/tool [on/off] [/command]`                                                                         |
+| `[on/off]`                     | Toggles on or off the tool functionality.                                                           |
+| `[/command]`                   | The command to bind.                                                                                |
+| `Valid Commands:`              | ``[any_command_&_suffix]``                                                                          |
+
+| **/tool command**                                                                                                                  | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Binds a tool to the item in your hand.                                                              |
+| **Usage**                      | `/tool [on/off] [/command]`                                                                         |
+| `[/command]`                   | The new command to bind.                                                                            |
+
 ***
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
 
-| **/brush [on/off] (block(,array)) (size)**                                                                                         | |
+| **/brush**                                                                                                                         | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                                            |
@@ -355,13 +375,13 @@
 | `(block(,array))`              | The pattern of blocks to set. Ex: 1,2,3.                                                            |
 | `(size)`                       | The size of the brush.                                                                              |
 
-| **/brush block [block(,array)]**                                                                                                   | |
+| **/brush block**                                                                                                                   | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush block [block(,array)]`                                                                      |
 | `[block(,array)]`              | The pattern of blocks to set. Ex: 1,2,3.                                                            |
 
-| **/brush shape [shape]**                                                                                                           | |
+| **/brush shape**                                                                                                                   | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush shape [shape]`                                                                              |
@@ -372,25 +392,25 @@
 |--------------------------------------------------------------------------------------------------------------------------------------|
 | **Flood fill** replaces all connected blocks of the same type. Use the `Size` setting to limit the maximum number of tiles affected. |
 
-| **/size [size]**                                                                                                                   | |
+| **/size**                                                                                                                          | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush size [size]`                                                                                |
 | `[size]`                       | The size of the brush.                                                                              |
 
-| **/brush height [height]**                                                                                                         | |
+| **/brush height**                                                                                                                  | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush height [height]`                                                                            |
 | `[height]`                     | The height of the brush.                                                                            |
 
-| **/brush hollow [true/false]**                                                                                                     | |
+| **/brush hollow**                                                                                                                  | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush hollow [true/false]`                                                                        |
 | `[true/false]`                 | Create hollow shapes instead.                                                                       |
 
-| **/brush replace [true/false]**                                                                                                    | |
+| **/brush replace**                                                                                                                 | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush replace [true/false]`                                                                       |
