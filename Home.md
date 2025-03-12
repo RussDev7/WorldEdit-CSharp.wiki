@@ -17,6 +17,7 @@ Please check out their project as well as they deserve the credit.
 * [Deployment & Test Environment](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Deployment-&-Test-Environment)
 * [Quick Start](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Quick-Start)
 * [Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands)
+* [Image to Pixel‐art Editor (Plugin)](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Image-to-Pixel%E2%80%90art-Editor-(Plugin))
 
 ## Links
 
