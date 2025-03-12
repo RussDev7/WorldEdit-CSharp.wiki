@@ -9,6 +9,11 @@ This project was designed to be as deployable as possible and to be ready to go 
 | Two integer values defining the `Y` positions of your worlds _top_ and _bottom_.                                      |
 | **Example:** `new Tuple<int, int>(62, -62)` The worlds max height is _62_, while the worlds bottom is _-62_.          |
 
+| **ItemIDValues:**                                                                                                     |
+|-----------------------------------------------------------------------------------------------------------------------|
+| Two integer values defining the `Minimum` and `Maximum` block ids of your game.                                       |
+| **Example:** `new Tuple<int, int>(0, 93)` The minimum block id is _0_, while the max id is _93_.                      |
+
 | **AirID:**                                                                                                            |
 |-----------------------------------------------------------------------------------------------------------------------|
 | An integer value defining the games `Air` ID.                                                                         |
