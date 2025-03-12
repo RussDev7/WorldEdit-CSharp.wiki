@@ -45,8 +45,8 @@
   - Y-Axis
 
 ### Color Filter Tools
-- **Delete Null Colors**: Remove colors from filter not used in the pixel art.
-- **Reset Colors**: Reset the color filter settings.
+- **Delete Null Colors**: Remove colors from the filter not used in the render.
+- **Delete Color**: Remove a specified render color from the filter.
 
 ### Grid Options
 - **Show Grid**: Toggle grid visibility over the pixel art.
