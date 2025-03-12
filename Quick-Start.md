@@ -30,7 +30,7 @@ You can mark the two points using different methods:
 4. Replace the sand with dirt: `/replace 3 1`
 5. Clear the area: `/set 0`
 6. Generate walls out of stone: `/walls 6`
-7. Look in a cardinal direction (not diagonal) and repeat your selection: `/copy` then `/stack 4`
+7. Look in a cardinal direction (not diagonal) and repeat your selection: `/stack 4`
 
 Let’s undo your changes!
 * Undo 7 times: `/undo 7`
