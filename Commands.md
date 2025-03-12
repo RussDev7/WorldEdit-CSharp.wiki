@@ -360,7 +360,7 @@
 | **/tool command**                                                                                                                  | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Binds a tool to the item in your hand.                                                              |
-| **Usage**                      | `/tool [on/off] [/command]`                                                                         |
+| **Usage**                      | `/tool command [/command]`                                                                          |
 | `[/command]`                   | The new command to bind.                                                                            |
 
 ***
