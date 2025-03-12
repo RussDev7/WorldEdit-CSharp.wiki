@@ -11,7 +11,7 @@ This project was designed to be as deployable as possible and to be ready to go 
 
 | **ItemIDValues:**                                                                                                     |
 |-----------------------------------------------------------------------------------------------------------------------|
-| Two integer values defining the `Minimum` and `Maximum` block ids of your game.                                       |
+| Two integer values defining the `Minimum` and `Maximum` block ids of your game or project.                            |
 | **Example:** `new Tuple<int, int>(0, 93)` The minimum block id is _0_, while the max id is _93_.                      |
 
 | **AirID:**                                                                                                            |
