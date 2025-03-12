@@ -1,5 +1,10 @@
 ## 🖼️ Image ➔ 🎨 Pixel Art Editor ➔ 🏗️ Schematic
-![ImageToPixelartEditor](https://github.com/user-attachments/assets/8773212b-1795-47dc-b611-8a121101ecda)
+
+#### Create pixel arts with ease using this all in one editor! Upload them right into your project via a schematic file!
+
+![ImageToPixelartEditor](https://github.com/user-attachments/assets/680d4a0f-9fe8-4f6e-9422-a6532ad8fbe3)
+
+***
 
 ## Main Features
 - **Resizable**: The whole window can be resized with the grip.
@@ -21,7 +26,7 @@
   - **Copy to Clipboard**: Copy the generated pixel art.
   - **Save Image**: Save the generated pixel art as an image.
   - **Set New Ratio**: Adjust the zoom ratio.
-  - **Overwrite Existing File**: Overwrite existing schematic files.
+  - **Custom Color Picker**: Pick a source color and add it to the filter.
   - **Open New Image**: Load a new image for conversion.
   - **Convert to Pixel Art**: Convert the current image to pixel art.
   - **Save Schematic to File**: Save the schematic file.
@@ -32,6 +37,9 @@
   - 90 Degrees
   - 180 Degrees
   - 270 Degrees
+- **Schematic Mode**:
+  - Standing
+  - Flat
 - **World Axis**:
   - X-Axis
   - Y-Axis
@@ -62,14 +70,16 @@
   - Sigma= value
 
 ### Color Filter Settings
-- **Use Tiles**: Include tiles in color filter.
-- **Use Walls**: Include walls in color filter.
-- **Build Safe**: Ensure safe build parameters.
 - **Unique Colors**: Filter for unique colors only.
 
 ### Color Filter Data
 - **Total Colors**: Displays the total number of colors used.
 - **Filtered Colors**: Displays the number of colors after filtering.
+
+### Color Filter Manager
+- **Load Color Filter**: Load an existing color filter from a file.
+- **Save Color Filter**: Save the existing color filter to a file.
+- **Reset Colors**: Reset the color filter from the default file.
 
 ### Pixel Art Statistics
 - **Total Height**: Height of the pixel art.
