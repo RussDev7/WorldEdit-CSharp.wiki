@@ -4,52 +4,57 @@ This project was designed to be as deployable as possible and to be ready to go 
 
 ### Class Definitions:
 
-| **WorldHeights:**                                                                                                     |
-|-----------------------------------------------------------------------------------------------------------------------|
-| Two integer values defining the `Y` positions of your worlds _top_ and _bottom_.                                      |
-| **Example:** `new Tuple<int, int>(62, -62)` The worlds max height is _62_, while the worlds bottom is _-62_.          |
+| **WorldHeights:**                                                                                                                                     |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Two integer values defining the `Y` positions of your worlds _top_ and _bottom_.                                                                      |
+| **Example:** `new Tuple<int, int>(62, -62)` The worlds max height is _62_, while the worlds bottom is _-62_.                                          |
 
-| **ItemIDValues:**                                                                                                     |
-|-----------------------------------------------------------------------------------------------------------------------|
-| Two integer values defining the `Minimum` and `Maximum` _block ids_ of your game or project.                            |
-| **Example:** `new Tuple<int, int>(0, 93)` The minimum block id is _0_, while the max id is _93_.                      |
+| **ItemIDValues:**                                                                                                                                     |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Two integer values defining the `Minimum` and `Maximum` _block ids_ of your game or project.                                                          |
+| **Example:** `new Tuple<int, int>(0, 93)` The minimum block id is _0_, while the max id is _93_.                                                      |
 
-| **AirID:**                                                                                                            |
-|-----------------------------------------------------------------------------------------------------------------------|
-| An integer value defining the games `Air` ID.                                                                         |
-| **Example:** `AirID = 0` The games ID for air or empty blocks would be _0_.                                           |
+| **AirID:**                                                                                                                                            |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| An integer value defining the games `Air` ID.                                                                                                         |
+| **Example:** `AirID = 0` The games ID for air or empty blocks would be _0_.                                                                           |
 
-| **LogID:**                                                                                                            |
-|-----------------------------------------------------------------------------------------------------------------------|
-| An integer value defining the games `Log` ID.                                                                         |
-| **Example:** `LogID = 17` The games ID for log blocks would be _17_.                                                  |
+| **LogID:**                                                                                                                                            |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| An integer value defining the games `Log` ID.                                                                                                         |
+| **Example:** `LogID = 17` The games ID for log blocks would be _17_.                                                                                  |
 
-| **LeavesID:**                                                                                                         |
-|-----------------------------------------------------------------------------------------------------------------------|
-| An integer value defining the games `Leaves` ID.                                                                      |
-| **Example:** `LeavesID = 18` The games ID for leave blocks would be _18_.                                             |
+| **LeavesID:**                                                                                                                                         |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| An integer value defining the games `Leaves` ID.                                                                                                      |
+| **Example:** `LeavesID = 18` The games ID for leave blocks would be _18_.                                                                             |
 
 ### World Utilities:
 
-| **GetUsersCursorLocation():**                                                                                         |
-|-----------------------------------------------------------------------------------------------------------------------|
-| A vector3 value defining the games cursor location. This is the in reach block location the player can interact with. |
-| **Example:** `DNA.CastleMinerZ.UI.InGameHUD.Instance.ConstructionProbe._worldIndex` CastleMinerZ's interpretation.    |
+| **GetUsersCursorLocation():**                                                                                                                         |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A vector3 value defining the games cursor location. This is the in reach block location the player can interact with.                                 |
+| **Example:** `DNA.CastleMinerZ.UI.InGameHUD.Instance.ConstructionProbe._worldIndex` CastleMinerZ's interpretation.                                    |
 
-| **GetUsersLocation():**                                                                                               |
-|-----------------------------------------------------------------------------------------------------------------------|
-| A vector3 value defining the players location.                                                                        |
-| **Example:** `DNA.CastleMinerZ.CastleMinerZGame.Instance.LocalPlayer.LocalPosition` CastleMinerZ's interpretation.    |
+| **GetUsersLocation():**                                                                                                                               |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A vector3 value defining the players location.                                                                                                        |
+| **Example:** `DNA.CastleMinerZ.CastleMinerZGame.Instance.LocalPlayer.LocalPosition` CastleMinerZ's interpretation.                                    |
 
-| **GetBlockFromLocation():**                                                                                           |
-|-----------------------------------------------------------------------------------------------------------------------|
-| A returned integer value of the block ID from a specified vector3 (XYZ) location.                                     |
-| **Example:** `DNA.CastleMinerZ.UI.InGameHUD.GetBlock(new DNA.IntVector3(x, y, z))` CastleMinerZ's interpretation.     |
+| **GetUsersHeldItem():**                                                                                                                               |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| An integer value defining the currently held item from the user.                                                                                      |
+| **Example:** `DNA.CastleMinerZ.CastleMinerZGame.Instance.LocalPlayer.PlayerInventory.ActiveInventoryItem.ItemClass.ID` CastleMinerZ's interpretation. |
 
-| **PlaceBlock():**                                                                                                     |
-|-----------------------------------------------------------------------------------------------------------------------|
-| A method for placing a block ID at a specified vector3 (XYZ) location.                                                |
-| **Example:** `DNA.CastleMinerZ.Net.AlterBlockMessage.Send(player, location, blockID)` CastleMinerZ's interpretation.  |
+| **GetBlockFromLocation():**                                                                                                                           |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A returned integer value of the block ID from a specified vector3 (XYZ) location.                                                                     |
+| **Example:** `DNA.CastleMinerZ.UI.InGameHUD.GetBlock(new DNA.IntVector3(x, y, z))` CastleMinerZ's interpretation.                                     |
+
+| **PlaceBlock():**                                                                                                                                     |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A method for placing a block ID at a specified vector3 (XYZ) location.                                                                                |
+| **Example:** `DNA.CastleMinerZ.Net.AlterBlockMessage.Send(player, location, blockID)` CastleMinerZ's interpretation.                                  |
 
 ***
 
@@ -114,27 +119,27 @@ When you make changes to the source code and wish to reupload it into the game, 
 
 Bellow are some Tweaks that are aimed at making testing and developing much easier.
 
-| **Enable the chat in offline games:**                                                                                                     | |
-|-------------------------------------------------------------------------------------------------------------------------------------------|-|
-| Action:   | Remove _if statement_ parameters `else if (this._game.IsOnlineGame && !this.IsChatting && controllerMapping.TextChat.Released)` |
-| Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnPlayerInput()`                                                                                 |
-| Remove:   | `this._game.IsOnlineGame &&`                                                                                                    |
+| **Enable the chat in offline games:**                                                                                                               | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| Action:   | Remove _if statement_ parameters `else if (this._game.IsOnlineGame && !this.IsChatting && controllerMapping.TextChat.Released)`           |
+| Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnPlayerInput()`                                                                                           |
+| Remove:   | `this._game.IsOnlineGame &&`                                                                                                              |
 
-| **Increase placement range:**                                                                                                             | |
-|-------------------------------------------------------------------------------------------------------------------------------------------|-|
-| Action:   | Change float value from 5 -> 420 (any range you want)                                                                           |
-| Location: | `DNA.CastleMinerZ.UI.InGameHUD.DoConstructionModeUpdate()`                                                                      |
-| Example:  | See below:                                                                                                                      |
+| **Increase placement range:**                                                                                                                       | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| Action:   | Change float value from 5 -> 420 (any range you want)                                                                                     |
+| Location: | `DNA.CastleMinerZ.UI.InGameHUD.DoConstructionModeUpdate()`                                                                                |
+| Example:  | See below:                                                                                                                                |
 
 ```csharp
 this.ConstructionProbe.Init(translation, Vector3.Add(translation, Vector3.Multiply(localToWorld.Forward, 420f)), this.PlayerInventory.ActiveInventoryItem.ItemClass.IsMeleeWeapon);
 ```
 
-| **Display the targeted block name and id:**                                                                                               | |
-|-------------------------------------------------------------------------------------------------------------------------------------------|-|
-| Action:   | Replace _if statement_ contents: `if (this.ConstructionProbe.AbleToBuild && this.PlayerInventory.ActiveInventoryItem != null)`  |
-| Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnDraw()`                                                                                        |
-| Code:     | See below:                                                                                                                      |
+| **Display the targeted block name and id:**                                                                                                         | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| Action:   | Replace _if statement_ contents: `if (this.ConstructionProbe.AbleToBuild && this.PlayerInventory.ActiveInventoryItem != null)`            |
+| Location: | `DNA.CastleMinerZ.UI.InGameHUD.OnDraw()`                                                                                                  |
+| Code:     | See below:                                                                                                                                |
 
 ```csharp
 DNA.CastleMinerZ.Terrain.BlockType blockType = DNA.CastleMinerZ.Terrain.BlockType.GetType(InGameHUD.GetBlock(this.ConstructionProbe._worldIndex));
