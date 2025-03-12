@@ -60,8 +60,7 @@ The reason CastleMinerZ was used for this test environment was due a couple of k
 2. Secondly, the game is built 100% in XNA .NET Framework. This means the entire games code is un-obfuscated and can be edited entirely in a CSharp decompiler such as [DnSpy](https://github.com/dnSpyEx/dnSpy/).
 
 ## Disclaimer!
-_By by no means is this post aimed at promoting "modding" or "hacking" to where the online player experiences are effected.
-This post is rather providing information aimed at giving mod developers, contributors, and enthusiasts of WorldEdit-CSharp an easier environment to test their work and experiment with the project._
+_By by no means is this post aimed at promoting "modding" or "hacking" to where the online player experiences are effected. This post is rather providing information aimed at giving mod developers, contributors, and enthusiasts of WorldEdit-CSharp an easier environment to test their work and experiment with the project._
 
 ***
 
