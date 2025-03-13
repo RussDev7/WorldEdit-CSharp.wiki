@@ -257,23 +257,25 @@ spriteBatch.DrawString(this._game._medFont, blockType.Name + " (" + ((int)blockT
 
 # Showcasing Commands
 
-**Bellow is a required tweak for the `/brightness` showcase command:**
+These are some tools that where used for the showcasing of WorldEdit. These commands are more then likely to be obsolete for your purposes and can be removed from your environment.
+
+**Commands:**
+
+| **/cc**                                                                                                                                             | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Clears the chat.                                                                                                     |
+| **Usage**                      | `/cc`                                                                                                                |
+
+| **/brightness**                                                                                                                                     | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Change the brightness.                                                                                               |
+| **Usage**                      | `/brightness [amount]`                                                                                               |
+| `[amount]`                     | The level of brightness to apply. Use '1' for default.                                                               |
+
+Bellow is a required tweak for the `/brightness` showcase command:
 
 | **Allow for full brightness:**                                                                                                                      | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | Action:   | Remove a line within the `RefreshPlayer()` method.                                                                                        |
 | Location: | `DNA.CastleMinerZ.UI.InGameHUD.RefreshPlayer()`                                                                                           |
 | Remove:   | `this.PlayerHealth = 1f;`                                                                                                                 |
-
-**Commands:**
-
-| **/cc**                                                                                                                            | |
-|------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Clears the chat.                                                                                    |
-| **Usage**                      | `/cc`                                                                                               |
-
-| **/brightness**                                                                                                                    | |
-|------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Change the brightness.                                                                              |
-| **Usage**                      | `/brightness [amount]`                                                                              |
-| `[amount]`                     | The level of brightness to apply. Use '1' for default.                                              |
