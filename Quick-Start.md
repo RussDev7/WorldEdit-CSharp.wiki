@@ -24,12 +24,12 @@ You can mark the two points using different methods:
 
 # Doing things with the selection
 
-1. Set the entire thing to bedrock: `/set 14`
-2. Set the entire thing to stone: `/set 6`
-3. Set the selection to 50% sand, 50% glass: `/set 3,48`
-4. Replace the sand with dirt: `/replace 3 1`
+1. Set the entire thing to bedrock: `/set bedrock`
+2. Set the entire thing to stone: `/set stone`
+3. Set the selection to 50% sand, 50% glass: `/set sand,glass`
+4. Replace the sand with dirt: `/replace sand dirt`
 5. Clear the area: `/set 0`
-6. Generate walls out of stone: `/walls 6`
+6. Generate walls out of stone: `/walls stone`
 7. Look in a cardinal direction (not diagonal) and repeat your selection: `/stack 4`
 
 Let’s undo your changes!
