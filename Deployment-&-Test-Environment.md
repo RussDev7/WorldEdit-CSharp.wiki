@@ -115,6 +115,113 @@ When you make changes to the source code and wish to reupload it into the game, 
 
 ***
 
+# CastleMinerZ Block IDs
+
+<details>
+  <summary>Block IDs</summary>
+  
+  ```csharp
+  0  = Empty
+  1  = Dirt
+  2  = Grass
+  3  = Sand
+  4  = Lantern
+  5  = FixedLantern
+  6  = Rock
+  7  = GoldOre
+  8  = IronOre
+  9  = CopperOre
+  10 = CoalOre
+  11 = DiamondOre
+  12 = SurfaceLava
+  13 = DeepLava
+  14 = Bedrock
+  15 = Snow
+  16 = Ice
+  17 = Log
+  18 = Leaves
+  19 = Wood
+  20 = BloodStone
+  21 = SpaceRock
+  22 = IronWall
+  23 = CopperWall
+  24 = GoldenWall
+  25 = DiamondWall
+  26 = Torch
+  27 = TorchPOSX
+  28 = TorchNEGZ
+  29 = TorchNEGX
+  30 = TorchPOSZ
+  31 = TorchPOSY
+  32 = TorchNEGY
+  33 = Crate
+  34 = NormalLowerDoorClosedZ
+  35 = NormalLowerDoorClosedX
+  36 = NormalLowerDoor
+  37 = NormalUpperDoorClosed
+  38 = NormalLowerDoorOpenZ
+  39 = NormalLowerDoorOpenX
+  40 = NormalUpperDoorOpen
+  41 = TNT
+  42 = C4
+  43 = Slime
+  44 = SpaceRockInventory
+  45 = GlassBasic
+  46 = GlassIron
+  47 = GlassStrong
+  48 = GlassMystery
+  49 = CrateStone
+  50 = CrateCopper
+  51 = CrateIron
+  52 = CrateGold
+  53 = CrateDiamond
+  54 = CrateBloodstone
+  55 = CrateSafe
+  56 = SpawnPointBasic
+  57 = SpawnPointBuilder
+  58 = SpawnPointCombat
+  59 = SpawnPointExplorer
+  60 = StrongLowerDoorClosedZ
+  61 = StrongLowerDoorClosedX
+  62 = StrongLowerDoor
+  63 = StrongUpperDoorClosed
+  64 = StrongLowerDoorOpenZ
+  65 = StrongLowerDoorOpenX
+  66 = StrongUpperDoorOpen
+  67 = LanternFancy
+  68 = TurretBlock
+  69 = LootBlock
+  70 = LuckyLootBlock
+  71 = BombBlock
+  72 = EnemySpawnOn
+  73 = EnemySpawnOff
+  74 = EnemySpawnRareOn
+  75 = EnemySpawnRareOff
+  76 = EnemySpawnAltar
+  77 = TeleportStation
+  78 = CraftingStation
+  79 = HellForge
+  80 = AlienSpawnOn
+  81 = AlienSpawnOff
+  82 = HellSpawnOn
+  83 = HellSpawnOff
+  84 = BossSpawnOn
+  85 = BossSpawnOff
+  86 = EnemySpawnDim
+  87 = EnemySpawnRareDim
+  88 = AlienSpawnDim
+  89 = HellSpawnDim
+  90 = BossSpawnDim
+  91 = AlienHordeOn
+  92 = AlienHordeOff
+  93 = AlienHordeDim
+  94 = NumberOfBlocks
+  ```
+  
+</details>
+
+***
+
 # Quality of Life Tweaks
 
 Bellow are some Tweaks that are aimed at making testing and developing much easier.
