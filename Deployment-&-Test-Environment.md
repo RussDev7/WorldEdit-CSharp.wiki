@@ -257,7 +257,7 @@ spriteBatch.DrawString(this._game._medFont, blockType.Name + " (" + ((int)blockT
 
 # Showcasing Commands
 
-These are some tools that where used for the showcasing of WorldEdit. These commands are more then likely to be obsolete for your purposes and can be removed from your environment.
+These are some tools that where used for the showcasing of WorldEdit. These commands are more then likely obsolete for your testing purposes and can be removed from your environment.
 
 **Commands:**
 
