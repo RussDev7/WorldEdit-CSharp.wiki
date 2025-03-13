@@ -255,7 +255,7 @@ spriteBatch.DrawString(this._game._medFont, blockType.Name + " (" + ((int)blockT
 
 ****
 
-# Showcase Tools
+# Showcasing Commands
 
 **Bellow is a required tweak for the `/brightness` showcase command:**
 
