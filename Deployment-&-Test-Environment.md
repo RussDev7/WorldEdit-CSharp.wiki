@@ -253,6 +253,10 @@ DNA.CastleMinerZ.Terrain.BlockType blockType = DNA.CastleMinerZ.Terrain.BlockTyp
 spriteBatch.DrawString(this._game._medFont, blockType.Name + " (" + ((int)blockType._type).ToString() + ")", new Vector2((float)rectangle.Right - (this._game._medFont.MeasureString(blockType.Name).X + 45f) * Screen.Adjuster.ScaleFactor.Y, (float)(this._game._medFont.LineSpacing * 4) * Screen.Adjuster.ScaleFactor.Y), CMZColors.MenuAqua * 0.75f, 0f, Vector2.Zero, Screen.Adjuster.ScaleFactor.Y, SpriteEffects.None, 0f);
 ```
 
+****
+
+# Showcase Tools
+
 **Bellow is a required tweak for the `/brightness` showcase command:**
 
 | **Allow for full brightness:**                                                                                                                      | |
@@ -260,3 +264,16 @@ spriteBatch.DrawString(this._game._medFont, blockType.Name + " (" + ((int)blockT
 | Action:   | Remove a line within the `RefreshPlayer()` method.                                                                                        |
 | Location: | `DNA.CastleMinerZ.UI.InGameHUD.RefreshPlayer()`                                                                                           |
 | Remove:   | `this.PlayerHealth = 1f;`                                                                                                                 |
+
+**Commands:**
+
+| **/cc**                                                                                                                            | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Clears the chat.                                                                                    |
+| **Usage**                      | `/cc`                                                                                               |
+
+| **/brightness**                                                                                                                    | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Change the brightness.                                                                              |
+| **Usage**                      | `/brightness [amount]`                                                                              |
+| `[amount]`                     | The level of brightness to apply. Use '1' for default.                                              |
