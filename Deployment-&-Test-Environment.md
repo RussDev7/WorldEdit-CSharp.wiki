@@ -4,12 +4,6 @@ This project was designed to be as deployable as possible and to be ready to go 
 
 ### Class Definitions:
 
-| **ClassTypeLocation:**                                                                                                                                |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Specifies the class type where the world edit methods are located. Ensure this points to the correct class containing the relevant commands.          |
-| **Example:** `typeof(DNA.CastleMinerZ.UI.PlainChatInputScreen)` The namespace and class where the _WorldEdit.cs_ methods are loaded into.             |
-| **What Do I Use:** Use `GetType()` for normal applications. For running the _tool_'s method from a _static void_ use `typeof(Program)`.               |
-
 | **WorldHeights:**                                                                                                                                     |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Two integer values defining the `Y` positions of your worlds _top_ and _bottom_.                                                                      |
