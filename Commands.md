@@ -127,16 +127,24 @@
 | **/replace**                                                                                                                       | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks in the selection with another.                                                   |
-| **Usage**                      | `/replace [source block] [block(,array)]`                                                           |
-| `[source block]`               | The mask representing blocks to replace.                                                            |
+| **Usage**                      | `/replace [source block,(all)] [block(,array)]`                                                     |
+| `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                           |
 | `[block(,array)]`              | The pattern of blocks to replace with.                                                              |
 
 | **/allexcept**                                                                                                                     | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks except a desired block pattern.                                                  |
-| **Usage**                      | `/replace [source block] [block(,array)]`                                                           |
+| **Usage**                      | `/allexcept [source block(,array)] (to block(,array))`                                              |
 | `[source block(,array)]`       | The mask pattern representing blocks to exclude.                                                    |
 | `(to block(,array))`           | The pattern of blocks to replace with.                                                              |
+
+| **/massreplace**                                                                                                                   | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Replace all blocks within a circular radii with another.                                            |
+| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block(,array)]`                                      |
+| `[radii]`                      | The radii of the circular region.                                                                   |
+| `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                           |
+| `[to block(,array)]`           | The pattern of blocks to replace with.                                                              |
 
 | **/walls**                                                                                                                         | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
