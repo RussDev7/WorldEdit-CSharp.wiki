@@ -222,6 +222,20 @@ When you make changes to the source code and wish to reupload it into the game, 
 
 ***
 
+# Give CastleMinerZ (32-bit process) More Memory
+
+Since CastleMinerZ is a 32-bit process, the max memory the game will reference (use) is 2GB. For 64-bit users, you can actually force the process to reference up to 4GB (or 3GB on a 32-bit OS with /3GB enabled) by enabling a flag within the games header file. You cannot go beyond 4GB however since `2^32` is the max byte capacity for 32-bits. To do this you would have to compile the game as 64-bits.
+
+**Quick Guide:**
+1. Put your games executable in DnSpy.
+2. Navigate to _PE_ (portable executable).
+3. Click the _File Header_.
+4. Find the **Large Address Aware** flag and check it.
+5. Finally click the save all icon from the top (or `File > Save All`) and click 'ok'.
+<img src="https://github.com/user-attachments/assets/ae01c849-6dea-4208-8eca-79a182b7bcd8" width="600" height="600">
+
+***
+
 # Quality of Life Tweaks
 
 Bellow are some Tweaks that are aimed at making testing and developing much easier.
