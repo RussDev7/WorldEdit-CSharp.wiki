@@ -98,4 +98,4 @@ Also included in this projects source, is a very lightweight and simple program 
 The conversion tool is designed to use the image name to dynamically gather the required **name** and **id**. Use the naming format below for your images:
 * `blockname,id.*`
 
-<img src="https://github.com/user-attachments/assets/2ae9d7cc-657a-42cf-aee7-26e47e7e5557" width="800" height="463">
+<img src="https://github.com/user-attachments/assets/2ae9d7cc-657a-42cf-aee7-26e47e7e5557" width="600" height="348">
