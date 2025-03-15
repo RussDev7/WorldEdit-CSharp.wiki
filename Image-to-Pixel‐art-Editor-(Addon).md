@@ -95,8 +95,7 @@ Also included in this projects source, is a very lightweight and simple program 
 3. Select your screenshot(s) and drop and drop them onto the executable.
    * An .XML file named `BlockColors.xml` will be created.
 
-The conversion tool is designed to use the image name to dynamically gather the required **name** and **id**. Please name your images in the following format:
+The conversion tool is designed to use the image name to dynamically gather the required **name** and **id**. Use the naming format below:
 * `blockname,id.*`
-
 
 <img src="https://github.com/user-attachments/assets/2ae9d7cc-657a-42cf-aee7-26e47e7e5557" width="800" height="463">
