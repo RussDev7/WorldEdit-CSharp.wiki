@@ -309,12 +309,16 @@
 | **/schem save**                                                                                                                    | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Save your clipboard into a schematic file.                                                          |
-| **Usage**                      | `/schem [save]`                                                                                     |
+| **Usage**                      | `/schem [save] (saveAir)`                                                                           |
+| `[save]`                       | Use the _save_ switch is for saving.                                                                |
+| `(saveAir)`                    | Retain all air blocks from within the build.                                                        |
 
 | **/schem load**                                                                                                                    | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Load a schematic into your clipboard.                                                               |
-| **Usage**                      | `/schem [load]`                                                                                     |
+| **Usage**                      | `/schem [load] (loadAir)`                                                                           |
+| `[load]`                       | Use the _load_ switch is for loading.                                                               |
+| `(loadAir)`                    | Retain all air blocks from within the schematic.                                                    |
 
 | **/copy**                                                                                                                          | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
