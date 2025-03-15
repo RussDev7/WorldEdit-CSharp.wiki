@@ -286,6 +286,18 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 | **Usage**                      | `/brightness [amount]`                                                                                               |
 | `[amount]`                     | The level of brightness to apply. Use '1' for default.                                                               |
 
+| **/tp**                                                                                                                                             | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Teleport the player to a new position.                                                                               |
+| **Usage**                      | `/tp [x] [y] [z]`                                                                                                    |
+| `[x] [y] [z]`                  | The new XYZ location to send the player.                                                                             |
+
+| **/time**                                                                                                                                           | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Change the worlds time.                                                                                              |
+| **Usage**                      | `/time [time]`                                                                                                       |
+| `[time]`                       | The time to set. Use 0-100 for time of day.                                                                          |
+
 Bellow is a required tweak for the `/brightness` showcase command:
 
 | **Allow for full brightness:**                                                                                                                      | |
