@@ -305,3 +305,10 @@ Bellow is a required tweak for the `/brightness` showcase command:
 | Action:   | Remove a line within the `RefreshPlayer()` method.                                                                                        |
 | Location: | `DNA.CastleMinerZ.UI.InGameHUD.RefreshPlayer()`                                                                                           |
 | Remove:   | `this.PlayerHealth = 1f;`                                                                                                                 |
+
+Optional:
+
+| **Make blocks full brightness:**                                                                                                                    | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| Action:   | Change the bool `this.DrawFullBright = fullBright;` to `this.DrawFullBright = true;`.                                                     |
+| Location: | `DNA.CastleMinerZ.Terrain.BlockType.BlockType();`                                                                                         |
