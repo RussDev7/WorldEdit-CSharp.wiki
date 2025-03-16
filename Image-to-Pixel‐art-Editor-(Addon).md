@@ -121,20 +121,20 @@ Bellow is a simple python script to display a screenshot of *Name*, *Visualized 
   import matplotlib.pyplot as plt
   
   # Load and parse the XML file.
-  tree = ET.parse("AdjustedBlockColors.xml") # Replace with your actual file path.
+  tree = ET.parse("BlockColors.xml")
   root = tree.getroot()
   
   # Extract color values, names, and IDs from the XML.
   colors = []
   names = []
   ids = []
-  
+
   for block in root.find("Blocks").findall("Block"):
-      color = block.get("Color")          # Get the color attribute.
-      name = block.get("Name", "Unknown") # Get the block name.
-      block_id = block.get("Id", "??")    # Get the block ID.
+      color = block.get("Color")            # Get the color attribute.
+      name = block.get("Name", "Unknown")   # Get the block name.
+      block_id = block.get("Id", "??")      # Get the block ID.
   
-      if color.startswith("#FF"):         # Remove alpha (FF).
+      if color.startswith("#FF"):           # Remove alpha (FF).
           color = "#" + color[3:]
   
       colors.append(color)
@@ -150,12 +150,15 @@ Bellow is a simple python script to display a screenshot of *Name*, *Visualized 
   # Display each color as a horizontal bar.
   for i, (color, name, block_id) in enumerate(zip(colors, names, ids)):
       ax.add_patch(plt.Rectangle((0, i), 1, 1, color=color))                                  # Draw horizontal color bar.
-      ax.text(-0.1, i + 0.5, name, ha="right", va="center", fontsize=10)                      # Name on the right.
-      ax.text(1.1, i + 0.5, block_id, ha="left", va="center", fontsize=10, fontweight="bold") # ID on the left.
+      ax.text(-0.1, i + 0.5, name, ha="right", va="center", fontsize=10)                      # Name on the left.
+      ax.text(1.1, i + 0.5, block_id, ha="left", va="center", fontsize=10, fontweight="bold") # ID on the right.
+  
+  # Invert the y-axis so that the first element is at the top.
+  ax.invert_yaxis()
   
   plt.show()
   ```
 
 </details>
 
-<img src="https://github.com/user-attachments/assets/d492e45c-46c6-4244-97ef-fe91e43809be" width="450" height="500">
+<img src="https://github.com/user-attachments/assets/32aee727-df1a-433c-ad4b-6a96f5285bcd" width="450" height="500">
