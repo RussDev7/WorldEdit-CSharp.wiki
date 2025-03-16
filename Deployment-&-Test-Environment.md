@@ -311,4 +311,5 @@ Optional:
 | **Make blocks full brightness:**                                                                                                                    | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | Action:   | Change the bool `this.DrawFullBright = fullBright;` to `this.DrawFullBright = true;`.                                                     |
+| Action 2: | Do this for all three incidences of `BlockType()`.                                                                                        |
 | Location: | `DNA.CastleMinerZ.Terrain.BlockType.BlockType();`                                                                                         |
