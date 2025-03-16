@@ -97,5 +97,65 @@ Also included in this projects source, is a very lightweight and simple program 
 
 The conversion tool is designed to use the image name to dynamically gather the required **name** and **id**. Use the naming format below for your images:
 * `blockname,id.*`
+  * Allowed Image Formats: `(.jpg, .png, .bpm)`
 
-<img src="https://github.com/user-attachments/assets/2ae9d7cc-657a-42cf-aee7-26e47e7e5557" width="700" height="406">
+<img src="https://github.com/user-attachments/assets/70adae80-7da8-42f3-bec9-ed9ac6b7d073" width="700" height="406">
+
+## Increase The Luminosity (optional)
+
+Another feature of this program is the ability to simply drop your `BlockColors.xml` file back into the executable and have it automatically increase the luminosity of your color data. Simply follow these directions bellow:
+
+1. Select your `BlockColors.xml` file and drop and drop it onto the executable.
+2. Enter the luminosity percentage increase (e.g., 10 for 10% increase).
+   * An .XML file named `AdjustedBlockColors.xml` will be created.
+
+### Want to see your color changes?
+
+Bellow is a simple python script to display a screenshot of *Name*, *Visualized Color*, & *ID* from within either `BlockColors.xml` or `AdjustedBlockColors.xml`.
+
+<details>
+  <summary>Python Script</summary>
+
+  ```py
+  import xml.etree.ElementTree as ET
+  import matplotlib.pyplot as plt
+  
+  # Load and parse the XML file.
+  tree = ET.parse("AdjustedBlockColors.xml") # Replace with your actual file path.
+  root = tree.getroot()
+  
+  # Extract color values, names, and IDs from the XML.
+  colors = []
+  names = []
+  ids = []
+  
+  for block in root.find("Blocks").findall("Block"):
+      color = block.get("Color")          # Get the color attribute.
+      name = block.get("Name", "Unknown") # Get the block name.
+      block_id = block.get("Id", "??")    # Get the block ID.
+  
+      if color.startswith("#FF"):         # Remove alpha (FF).
+          color = "#" + color[3:]
+  
+      colors.append(color)
+      names.append(name)
+      ids.append(block_id)
+  
+  # Plot the colors as horizontal bars.
+  fig, ax = plt.subplots(figsize=(8, len(colors) * 0.4))
+  ax.set_ylim(0, len(colors))
+  ax.set_xlim(-0.5, 1.5)
+  ax.axis("off")
+  
+  # Display each color as a horizontal bar.
+  for i, (color, name, block_id) in enumerate(zip(colors, names, ids)):
+      ax.add_patch(plt.Rectangle((0, i), 1, 1, color=color))                                  # Draw horizontal color bar.
+      ax.text(-0.1, i + 0.5, name, ha="right", va="center", fontsize=10)                      # Name on the right.
+      ax.text(1.1, i + 0.5, block_id, ha="left", va="center", fontsize=10, fontweight="bold") # ID on the left.
+  
+  plt.show()
+  ```
+
+</details>
+
+<img src="https://github.com/user-attachments/assets/d492e45c-46c6-4244-97ef-fe91e43809be" width="359" height="400">
