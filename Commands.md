@@ -427,3 +427,9 @@
 | **Description**                | Brushing commands.                                                                                  |
 | **Usage**                      | `/brush replace [true/false]`                                                                       |
 | `[true/false]`                 | Replaces only the block id the brush was used on.                                                   |
+
+| **/brush rapid**                                                                                                                   | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Brushing commands.                                                                                  |
+| **Usage**                      | `/brush rapid [true/false]`                                                                         |
+| `[true/false]`                 | Runs brushing commands continuously in rapid concession (Be extremely careful!).                    |
