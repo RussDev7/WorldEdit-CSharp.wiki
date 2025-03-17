@@ -29,16 +29,21 @@ This project was designed to be as deployable as possible and to be ready to go 
 | An integer value defining the games `Leaves` ID.                                                                                                      |
 | **Example:** `LeavesID = 18` The games ID for leave blocks would be _18_.                                                                             |
 
+| **WandItemID:**                                                                                                                                       |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| An integer value defining the `Wand` item ID.                                                                                                         |
+| **Example:** `WandItemID = 39` The wand item ID would be _39_ (Compass).                                                                              |
+
 ### World Utilities:
 
 | **GetUsersCursorLocation():**                                                                                                                         |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| A vector3 value defining the games cursor location. This is the in reach block location the player can interact with.                                 |
+| A vector3 value defining the games cursor location. This is the in reach block location the user can interact with.                                   |
 | **Example:** `DNA.CastleMinerZ.UI.InGameHUD.Instance.ConstructionProbe._worldIndex` CastleMinerZ's interpretation.                                    |
 
 | **GetUsersLocation():**                                                                                                                               |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| A vector3 value defining the players location.                                                                                                        |
+| A vector3 value defining the users location.                                                                                                          |
 | **Example:** `DNA.CastleMinerZ.CastleMinerZGame.Instance.LocalPlayer.LocalPosition` CastleMinerZ's interpretation.                                    |
 
 | **GetUsersHeldItem():**                                                                                                                               |
@@ -55,6 +60,11 @@ This project was designed to be as deployable as possible and to be ready to go 
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | A method for placing a block ID at a specified vector3 (XYZ) location.                                                                                |
 | **Example:** `DNA.CastleMinerZ.Net.AlterBlockMessage.Send(player, location, blockID)` CastleMinerZ's interpretation.                                  |
+
+| **TeleportUser():**                                                                                                                                   |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A method for teleporting the user to a specified vector3 (XYZ) location.                                                                              |
+| **Example:** `DNA.CastleMinerZ.CastleMinerZGame.Instance.GameScreen.TeleportToLocation(location, spawnOnTop)` CastleMinerZ's interpretation.          |
 
 ***
 
