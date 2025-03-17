@@ -162,3 +162,7 @@ Bellow is a simple python script to display a screenshot of *Name*, *Visualized 
 </details>
 
 <img src="https://github.com/user-attachments/assets/32aee727-df1a-433c-ad4b-6a96f5285bcd" width="450" height="500">
+
+# Gallery
+
+<img src="https://github.com/user-attachments/assets/205055fb-58ab-46db-b61f-8c77bfcb0ad0" width="500" height="282"><img src="https://github.com/user-attachments/assets/19984d73-8c7b-4baf-a705-4e5b83459559" width="500" height="282">
