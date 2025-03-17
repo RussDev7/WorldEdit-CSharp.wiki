@@ -287,7 +287,7 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 | `[amount]`                     | The level of brightness to apply. Use '1' for default.                                                               |
 
 <details>
-  <summary><code>/brightness</code> Dependency</summary>
+  <summary><code>/brightness</code> Dependencies</summary>
   <br>
 
   > | **Allow for full brightness:**                                                                                                                  | |
@@ -324,7 +324,7 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 | **Usage**                      | `/toggleui`                                                                                                          |
 
 <details>
-  <summary><code>/toggleui</code> Dependency</summary>
+  <summary><code>/toggleui</code> Dependencies</summary>
   <br>
 
   > | **Allow for toggle HUD and UI:**                                                                                                                | |
