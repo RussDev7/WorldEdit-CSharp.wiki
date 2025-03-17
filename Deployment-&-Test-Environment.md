@@ -286,6 +286,26 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 | **Usage**                      | `/brightness [amount]`                                                                                               |
 | `[amount]`                     | The level of brightness to apply. Use '1' for default.                                                               |
 
+<details>
+  <summary><code>/brightness</code> Dependency</summary>
+  <br>
+
+  > | **Allow for full brightness:**                                                                                                                  | |
+  > |-------------------------------------------------------------------------------------------------------------------------------------------------|-|
+  > | Action:   | Remove a line within the `RefreshPlayer()` method.                                                                                    |
+  > | Location: | `DNA.CastleMinerZ.UI.InGameHUD.RefreshPlayer()`                                                                                       |
+  > | Remove:   | `this.PlayerHealth = 1f;`                                                                                                             |
+
+  **Optional:**
+
+  > | **Make blocks full brightness:**                                                                                                                | |
+  > |-------------------------------------------------------------------------------------------------------------------------------------------------|-|
+  > | Action:   | Change the bool `this.DrawFullBright = fullBright;` to `this.DrawFullBright = true;`.                                                 |
+  > | Action 2: | Do this for all three incidences of `BlockType()`.                                                                                    |
+  > | Location: | `DNA.CastleMinerZ.Terrain.BlockType.BlockType();`                                                                                     |
+
+</details>
+
 | **/tp**                                                                                                                                             | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Teleport the player to a new position.                                                                               |
@@ -298,18 +318,24 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 | **Usage**                      | `/time [time]`                                                                                                       |
 | `[time]`                       | The time to set. Use 0-100 for time of day.                                                                          |
 
-Bellow is a required tweak for the `/brightness` showcase command:
-
-| **Allow for full brightness:**                                                                                                                      | |
+| **/toggleui**                                                                                                                                       | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
-| Action:   | Remove a line within the `RefreshPlayer()` method.                                                                                        |
-| Location: | `DNA.CastleMinerZ.UI.InGameHUD.RefreshPlayer()`                                                                                           |
-| Remove:   | `this.PlayerHealth = 1f;`                                                                                                                 |
+| **Description**                | Toggles the HUD and UI visibility.                                                                                   |
+| **Usage**                      | `/toggleui`                                                                                                          |
 
-Optional:
+<details>
+  <summary><code>/toggleui</code> Dependency</summary>
+  <br>
 
-| **Make blocks full brightness:**                                                                                                                    | |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
-| Action:   | Change the bool `this.DrawFullBright = fullBright;` to `this.DrawFullBright = true;`.                                                     |
-| Action 2: | Do this for all three incidences of `BlockType()`.                                                                                        |
-| Location: | `DNA.CastleMinerZ.Terrain.BlockType.BlockType();`                                                                                         |
+  > | **Allow for toggle HUD and UI:**                                                                                                                | |
+  > |-------------------------------------------------------------------------------------------------------------------------------------------------|-|
+  > | Action:   | Change a bool field from `private bool _hideUI` to `public static bool _hideUI`.                                                      |
+  > | Location: | `DNA.CastleMinerZ.UI.InGameHUD._hideUI`                                                                                               |
+
+  > | **Allow for toggle HUD and UI:**                                                                                                                | |
+  > |-------------------------------------------------------------------------------------------------------------------------------------------------|-|
+  > | Action:   | Add code to the first line of a function.                                                                                             |
+  > | Location: | `DNA.CastleMinerZ.UI.InGameHUD.DoConstructionModeUpdate()`                                                                            |
+  > | Add:      | `if (DNA.CastleMinerZ.UI.InGameHUD._hideUI) return;`                                                                                  |
+
+</details>
