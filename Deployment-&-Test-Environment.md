@@ -34,6 +34,13 @@ This project was designed to be as deployable as possible and to be ready to go 
 | An integer value defining the `Wand` item ID.                                                                                                         |
 | **Example:** `WandItemID = 39` The wand item ID would be _39_ (Compass).                                                                              |
 
+### Networking Definitions:
+
+| **IsNetworkSessionActive():**                                                                                                                         |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A boolean value defining whether the current game session is active or not.                                                                           |
+| **Example:** `DNA.CastleMinerZ.CastleMinerZGame.Instance.CurrentNetworkSession` CastleMinerZ's interpretation.                                        |
+
 ### World Utilities:
 
 | **GetUsersCursorLocation():**                                                                                                                         |
