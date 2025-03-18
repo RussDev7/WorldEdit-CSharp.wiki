@@ -1,5 +1,5 @@
 # First things first
-This project was designed to be as deployable as possible and to be ready to go right out of the box! That being said, it's important you pay close attention and change the following entrees within the `WorldEdit.cs` class to work around your game or project.
+This project was designed to be as deployable as possible and to be ready to go right out of the box! That being said, it's important you pay close attention and change the following entries within the `WorldEdit.cs` class to work around your game or project.
 * For the purpose of this test environment, editing these variables is not needed.
 
 ### Class Definitions:
