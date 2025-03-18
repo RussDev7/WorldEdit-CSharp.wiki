@@ -333,7 +333,7 @@
 | **/paste**                                                                                                                         | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Paste the clipboard’s contents.                                                                     |
-| **Usage**                      | `/paste (loadAir)`                                                                                  |
+| **Usage**                      | `/paste (useAir)`                                                                                   |
 | `(useAir)`                     | Retain all air blocks from within the clipboard (_true_ by default).                                |
 
 | **/rotate**                                                                                                                        | |
