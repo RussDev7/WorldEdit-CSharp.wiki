@@ -88,10 +88,10 @@
 
 # Gathering The Average Image Color (XML Color Filter Builder)
 
-Also included in this projects source, is a very lightweight and simple program for mass gathering the average color for images, and automatically porting the data to an XML file. This is a quick method to build the color filter for your game or project. Simply follow these directions bellow:
+Also included in this projects source, is a very lightweight and simple program for mass gathering the average color for images, and automatically porting the data to an XML file. This is a quick method to build the color filter for your game or project. Simply follow these directions below:
 
 1. Take screenshots of your blocks.
-2. Rename your screenshots using the formatting explained bellow.
+2. Rename your screenshots using the formatting explained below.
 3. Select your screenshot(s) and drop and drop them onto the executable.
    * An .XML file named `BlockColors.xml` will be created.
 
@@ -103,7 +103,7 @@ The conversion tool is designed to use the image name to dynamically gather the 
 
 ## Increase The Luminosity (optional)
 
-Another feature of this program is the ability to simply drop your `BlockColors.xml` file back into the executable and have it automatically increase the luminosity of your color data. Simply follow these directions bellow:
+Another feature of this program is the ability to simply drop your `BlockColors.xml` file back into the executable and have it automatically increase the luminosity of your color data. Simply follow these directions below:
 
 1. Select your `BlockColors.xml` file and drop and drop it onto the executable.
 2. Enter the luminosity percentage increase (e.g., 10 for 10% increase).
@@ -111,7 +111,7 @@ Another feature of this program is the ability to simply drop your `BlockColors.
 
 ### Want to see your color changes?
 
-Bellow is a simple python script to display a screenshot of *Name*, *Visualized Color*, & *ID* from within either `BlockColors.xml` or `AdjustedBlockColors.xml`.
+Below is a simple python script to display a screenshot of *Name*, *Visualized Color*, & *ID* from within either `BlockColors.xml` or `AdjustedBlockColors.xml`.
 
 <details>
   <summary>Python Script</summary>
