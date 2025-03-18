@@ -255,7 +255,7 @@ Since CastleMinerZ is a 32-bit process, the max memory the game will reference (
 
 # Quality of Life Tweaks
 
-Bellow are some Tweaks that are aimed at making testing and developing much easier.
+Below are some Tweaks that are aimed at making testing and developing much easier.
 
 | **Enable the chat in offline games:**                                                                                                               | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
