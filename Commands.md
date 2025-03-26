@@ -129,7 +129,7 @@
 | **Description**                | Replace all blocks in the selection with another.                                                   |
 | **Usage**                      | `/replace [source block,(all)] [to block,(all)]`                                                    |
 | `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                           |
-| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to replace all blocks.                             |
+| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to use all blocks.                                 |
 
 | **/allexcept**                                                                                                                     | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -144,7 +144,7 @@
 | **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)]`                                        |
 | `[radii]`                      | The radii of the circular region.                                                                   |
 | `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                           |
-| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to replace all blocks.                             |
+| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to use all blocks.                                 |
 
 | **/walls**                                                                                                                         | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
