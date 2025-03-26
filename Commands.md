@@ -127,9 +127,9 @@
 | **/replace**                                                                                                                       | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks in the selection with another.                                                   |
-| **Usage**                      | `/replace [source block,(all)] [block(,array)]`                                                     |
+| **Usage**                      | `/replace [source block,(all)] [to block,(all)]`                                                    |
 | `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                           |
-| `[block(,array)]`              | The pattern of blocks to replace with.                                                              |
+| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to replace all blocks.                             |
 
 | **/allexcept**                                                                                                                     | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -141,10 +141,10 @@
 | **/massreplace**                                                                                                                   | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks within a circular radii with another.                                            |
-| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block(,array)]`                                      |
+| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)]`                                        |
 | `[radii]`                      | The radii of the circular region.                                                                   |
 | `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                           |
-| `[to block(,array)]`           | The pattern of blocks to replace with.                                                              |
+| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to replace all blocks.                             |
 
 | **/walls**                                                                                                                         | |
 |------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -240,6 +240,16 @@
 | **Usage**                      | `/cube [block(,array)] [radii] (hollow)`                                                            |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                       |
 | `[radii]`                      | The radii of the cube.                                                                              |
+| `(hollow)`                     | Make a hollow cube.                                                                                 |
+
+| **/prism**                                                                                                                         | |
+|------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Makes a filled prism.                                                                               |
+| **Usage**                      | `/prism [block(,array)] [length] [width] (height) (hollow)`                                         |
+| `[block(,array)]`              | The pattern of blocks to set.                                                                       |
+| `[length]`                     | The length of the prism.                                                                            |
+| `[width]`                      | The width of the prism.                                                                             |
+| `(height)`                     | The height of the prism. Not specifying creates a equilateral. Use `-1` as a switch.                |
 | `(hollow)`                     | Make a hollow cube.                                                                                 |
 
 | **/sphere**                                                                                                                        | |
