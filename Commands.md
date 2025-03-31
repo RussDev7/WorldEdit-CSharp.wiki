@@ -386,6 +386,10 @@
 | **Usage**                      | `/tool command [/command]`                                                                             |
 | `[/command]`                   | The new command to bind.                                                                               |
 
+| **Tip:**                                                                                                                                |
+|-----------------------------------------------------------------------------------------------------------------------------------------|
+| **Tool** `/commands` cannot use aliases (shortcuts).                                                                                       |
+
 ***
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
