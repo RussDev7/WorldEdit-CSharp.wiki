@@ -323,7 +323,7 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 
 </details>
 
-| **/tp**                                                                                                                                             | |
+| **/teleport (or /tp)**                                                                                                                              | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Teleport the player to a new position.                                                                               |
 | **Usage**                      | `/tp [x] [y] [z]`                                                                                                    |
