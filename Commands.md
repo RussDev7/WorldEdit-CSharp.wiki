@@ -45,18 +45,18 @@
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
 
-| **/unstuck**                                                                                                                          | |
+| **/unstuck (or /!)**                                                                                                                  | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Escape from being stuck inside a block.                                                                |
 | **Usage**                      | `/unstuck`                                                                                             |
 
-| **/ascend**                                                                                                                           | |
+| **/ascend (or /asc)**                                                                                                                 | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go up a floor.                                                                                         |
 | **Usage**                      | `/ascend (levels)`                                                                                     |
 | `(levels)`                     | # of levels to ascend.                                                                                 |
 
-| **/descend**                                                                                                                          | |
+| **/descend (or /desc)**                                                                                                               | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go down a floor.                                                                                       |
 | **Usage**                      | `/descend (levels)`                                                                                    |
@@ -72,10 +72,10 @@
 | **Description**                | Pass through walls.                                                                                    |
 | **Usage**                      | `/thru`                                                                                                |
 
-| **/jump**                                                                                                                             | |
+| **/jumpto (or /j)**                                                                                                                   | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Teleport to the cursors location.                                                                      |
-| **Usage**                      | `/jump`                                                                                                |
+| **Usage**                      | `/jumpto`                                                                                              |
 
 | **/up**                                                                                                                               | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -124,21 +124,21 @@
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
 | `(thickness)`                  | The thickness of the line.                                                                             |
 
-| **/replace**                                                                                                                          | |
+| **/replace (or /rep, /re)**                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks in the selection with another.                                                      |
 | **Usage**                      | `/replace [source block,(all)] [to block,(all)]`                                                       |
 | `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                              |
 | `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to use all blocks.                                    |
 
-| **/allexcept**                                                                                                                        | |
+| **/allexcept (or /allex)**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks except a desired block pattern.                                                     |
 | **Usage**                      | `/allexcept [source block(,array)] (to block(,array))`                                                 |
 | `[source block(,array)]`       | The mask pattern representing blocks to exclude.                                                       |
 | `(to block(,array))`           | The pattern of blocks to replace with.                                                                 |
 
-| **/massreplace**                                                                                                                      | |
+| **/massreplace (or /massre)**                                                                                                         | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks within a circular radii with another.                                               |
 | **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)]`                                           |
@@ -278,7 +278,7 @@
 | `[height]`                     | The height of the cone.                                                                                |
 | `(hollow)`                     | Make a hollow cone.                                                                                    |
 
-| **/cylinder**                                                                                                                         | |
+| **/cylinder (or /cyl)**                                                                                                               | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Makes a filled cylinder.                                                                               |
 | **Usage**                      | `/cylinder [block(,array)] [radii] [height] (hollow)`                                                  |
@@ -304,7 +304,7 @@
 | `[radius]`                     | The radius of the ring.                                                                                |
 | `(hollow)`                     | Make a hollow ring.                                                                                    |
 
-| **/ringarray**                                                                                                                        | |
+| **/ringarray (or /ringa)**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Makes a hollowed ring at evenly spaced intervals.                                                      |
 | **Usage**                      | `/ringarray [block(,array)] [amount] [space]`                                                          |
@@ -316,17 +316,17 @@
 
 # [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#schematic-and-clipboard-commands)
 
-| **/schem save**                                                                                                                       | |
+| **/schematic save (or /schem save)**                                                                                                  | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Save your clipboard into a schematic file.                                                             |
-| **Usage**                      | `/schem [save] (saveAir)`                                                                              |
+| **Usage**                      | `/schematic [save] (saveAir)`                                                                          |
 | `[save]`                       | Use the _save_ switch is for saving.                                                                   |
 | `(saveAir)`                    | Retain all air blocks from within the build.                                                           |
 
-| **/schem load**                                                                                                                       | |
+| **/schem load (or /schem load)**                                                                                                      | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Load a schematic into your clipboard.                                                                  |
-| **Usage**                      | `/schem [load] (loadAir)`                                                                              |
+| **Usage**                      | `/schematic [load] (loadAir)`                                                                          |
 | `[load]`                       | Use the _load_ switch is for loading.                                                                  |
 | `(loadAir)`                    | Retain all air blocks from within the schematic.                                                       |
 
@@ -362,7 +362,7 @@
 | `(direction)`                  | The direction to flip, defaults to look direction.                                                     |
 | `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
-| **/clearclipboard**                                                                                                                   | |
+| **/clearclipboard (or /cc)**                                                                                                          | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Clear your clipboard.                                                                                  |
 | **Usage**                      | `/clearclipboard`                                                                                      |
@@ -390,7 +390,7 @@
 
 # [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
 
-| **/brush**                                                                                                                            | |
+| **/brush (or /br)**                                                                                                                   | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Brushing commands.                                                                                     |
 | **Usage**                      | `/brush [on/off] (block(,array)) (size)`                                                               |
