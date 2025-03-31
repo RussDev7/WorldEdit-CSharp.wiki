@@ -362,7 +362,7 @@
 | `(direction)`                  | The direction to flip, defaults to look direction.                                                     |
 | `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
-| **/clearclipboard (or /cc)**                                                                                                          | |
+| **/clearclipboard**                                                                                                                   | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Clear your clipboard.                                                                                  |
 | **Usage**                      | `/clearclipboard`                                                                                      |
