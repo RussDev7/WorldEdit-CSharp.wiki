@@ -312,6 +312,14 @@
 | `[amount]`                     | The amount of rings to generate.                                                                       |
 | `[space]`                      | The space between consecutive rings.                                                                   |
 
+| **/generate (or /gen, /g)**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Generates a shape according to a formula.                                                              |
+| **Usage**                      | `/generate [block(,array)] [expression] (hollow)`                                                      |
+| `[block(,array)]`              | The pattern of blocks to set.                                                                          |
+| `[expression]`                 | The radius of the ring.                                                                                |
+| `(hollow)`                     | Generate a hollow shape.                                                                               |
+
 ***
 
 # [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#schematic-and-clipboard-commands)
