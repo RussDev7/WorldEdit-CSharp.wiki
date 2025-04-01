@@ -317,7 +317,7 @@
 | **Description**                | Generates a shape according to a formula.                                                              |
 | **Usage**                      | `/generate [block(,array)] [expression(clipboard)] (hollow)`                                           |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
-| `[expression(clipboard)]`      | Expression to test block placement locations and set block type. Use `clipboard` to use clipboard.     |
+| `[expression(clipboard)]`      | Expression to test block placement locations and set block type. Use `clipboard` to use the clipboard. |
 | `(hollow)`                     | Generate a hollow shape.                                                                               |
 
 ***
