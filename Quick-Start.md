@@ -29,7 +29,7 @@ You can mark the two points using different methods:
 3. Set the selection to 50% sand, 50% glass: `/set sand,glassstrong`
 4. Replace the sand with dirt: `/replace sand dirt`
 5. Clear the area: `/set 0`
-6. Generate walls out of stone: `/walls stone`
+6. Generate an interesting shape: `/g 43 data=((32+15/2/pi*atan2(x,y))%16)+1; ((9.375-sqrt(x^2+y^2))^2+z^2)<9.765625`
 7. Look in a cardinal direction (not diagonal) and repeat your selection: `/stack 4`
 
 Let’s undo your changes!
