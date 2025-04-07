@@ -161,8 +161,9 @@
 | **/stack**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Repeat the contents of the selection.                                                                  |
-| **Usage**                      | `/stack (amount)`                                                                                      |
+| **Usage**                      | `/stack (amount) (useAir)`                                                                             |
 | `(amount)`                     | # of copies to stack.                                                                                  |
+| `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
 
 | **/spell**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
