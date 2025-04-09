@@ -158,6 +158,14 @@
 | **Usage**                      | `/smooth (iterations)`                                                                                 |
 | `(iterations)`                 | # of iterations to perform.                                                                            |
 
+| **/move**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Move the contents of the selection.                                                                    |
+| **Usage**                      | `/move [amount] (direction)`                                                                           |
+| `[amount]`                     | # of blocks to move.                                                                                   |
+| `(direction)`                  | Direction to move.                                                                                     |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
+
 | **/stack**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Repeat the contents of the selection.                                                                  |
