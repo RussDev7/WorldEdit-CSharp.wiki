@@ -165,6 +165,7 @@
 | `(amount)`                     | # of copies to stack.                                                                                  |
 | `(direction)`                  | Direction to stack.                                                                                    |
 | `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
 | **/stretch (or /str)**                                                                                                                | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -173,6 +174,7 @@
 | `(amount)`                     | # of copies to stretch.                                                                                |
 | `(direction)`                  | Direction to stretch.                                                                                  |
 | `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
 | **/spell**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
