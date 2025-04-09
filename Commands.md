@@ -161,8 +161,17 @@
 | **/stack**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Repeat the contents of the selection.                                                                  |
-| **Usage**                      | `/stack (amount) (useAir)`                                                                             |
+| **Usage**                      | `/stack (amount) (direction) (useAir)`                                                                 |
 | `(amount)`                     | # of copies to stack.                                                                                  |
+| `(direction)`                  | Direction to stack.                                                                                    |
+| `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
+
+| **/stretch (or /str)**                                                                                                                | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Stretch the contents of the selection.                                                                 |
+| **Usage**                      | `/stretch (amount) (direction) (useAir)`                                                               |
+| `(amount)`                     | # of copies to stretch.                                                                                |
+| `(direction)`                  | Direction to stretch.                                                                                  |
 | `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
 
 | **/spell**                                                                                                                            | |
