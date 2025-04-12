@@ -8,6 +8,7 @@
 * [Schematic and Clipboard Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#schematic-and-clipboard-commands)
 * [Tool Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#tool-commands)
 * [Brush Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#brush-commands)
+* [Utility Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#utility-commands)
 
 ***
 
@@ -137,14 +138,6 @@
 | **Usage**                      | `/allexcept [source block(,array)] (to block(,array))`                                                 |
 | `[source block(,array)]`       | The mask pattern representing blocks to exclude.                                                       |
 | `(to block(,array))`           | The pattern of blocks to replace with.                                                                 |
-
-| **/massreplace (or /massre)**                                                                                                         | |
-|---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Replace all blocks within a circular radii with another.                                               |
-| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)]`                                           |
-| `[radii]`                      | The radii of the circular region.                                                                      |
-| `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                              |
-| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to use all blocks.                                    |
 
 | **/walls**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -476,3 +469,21 @@
 | **Description**                | Brushing commands.                                                                                     |
 | **Usage**                      | `/brush rapid [true/false]`                                                                            |
 | `[true/false]`                 | Runs brushing commands continuously in rapid concession (Be extremely careful!).                       |
+
+***
+
+# [Utility Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#utility-commands)
+
+| **/removenear (or /nuke)**                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Remove all blocks within a cylindrical radii.                                                          |
+| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)]`                                           |
+| `[radii]`                      | The radii of the circular region.                                                                      |
+
+| **/replacenear (or /renear)**                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Replace all blocks within a cylindrical radii with another.                                            |
+| **Usage**                      | `/replacenear [radii] [source block,(all)] [to block,(all)]`                                           |
+| `[radii]`                      | The radii of the circular region.                                                                      |
+| `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                              |
+| `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to use all blocks.                                    |
