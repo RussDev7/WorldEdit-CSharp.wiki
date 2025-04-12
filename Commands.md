@@ -94,18 +94,18 @@
 
 # [Selection Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#selection-commands)
 
-| **/wand**                                                                                                                             | |
-|---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Get the wand item.                                                                                     |
-| **Usage**                      | `/wand [on/off]`                                                                                       |
-| `[on/off]`                     | Toggles on or off the wands functionality.                                                             |
-
 | **/pos**                                                                                                                              | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Set positions.                                                                                         |
 | **Usage**                      | `/pos [pos1/pos2..]`                                                                                   |
 | `[pos1]`                       | Coordinates to set the primary position to.                                                            |
 | `[pos2..]`                     | Coordinates to add as secondary positions.                                                             |
+
+| **/wand**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Get the wand item.                                                                                     |
+| **Usage**                      | `/wand [on/off]`                                                                                       |
+| `[on/off]`                     | Toggles on or off the wands functionality.                                                             |
 
 ***
 
