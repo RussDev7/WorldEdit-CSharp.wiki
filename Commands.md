@@ -107,6 +107,12 @@
 | **Usage**                      | `/wand [on/off]`                                                                                       |
 | `[on/off]`                     | Toggles on or off the wands functionality.                                                             |
 
+| **/count**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Counts the number of blocks matching a mask.                                                           |
+| **Usage**                      | `/count [find block(,array)]`                                                                          |
+| `[find block(,array)]`         | The mask of blocks to match.                                                                           |
+
 ***
 
 # [Region Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#region-commands)
