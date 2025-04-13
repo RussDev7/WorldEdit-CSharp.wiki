@@ -145,6 +145,12 @@
 | `[source block(,array)]`       | The mask pattern representing blocks to exclude.                                                       |
 | `(to block(,array))`           | The pattern of blocks to replace with.                                                                 |
 
+| **/overlay**                                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Set a block on top of blocks in the region.                                                            |
+| **Usage**                      | `/overlay [replace block(,array)]`                                                                     |
+| `[replace block(,array)]`      | The pattern of blocks to overlay the area with.                                                        |
+
 | **/walls**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Build the four sides of the selection.                                                                 |
@@ -208,9 +214,11 @@
 | **/wrap**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Fills only the outer-most air blocks of an object contained in this selection.                         |
-| **Usage**                      | `/wrap [replace block(,array)] (exclude surface)`                                                      |
+| **Usage**                      | `/wrap [replace block(,array)] (wrap direction(all)) (exclude direction)`                              |
 | `[replace block(,array)]`      | The pattern of blocks to wrap the area with.                                                           |
-| `(exclude surface)`            | Exclude the surface from being wrapped.                                                                |
+| `(wrap direction(all))`        | The singular direction to wrap the area. Use `all` to wrap all directions.                             |
+| `(exclude direction)`          | Exclude a surface direction from being wrapped.                                                        |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
 | **/matrix**                                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
