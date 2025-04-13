@@ -42,6 +42,11 @@
 | **Usage**                      | `/redo (times)`                                                                                        |
 | `(amount)`                     | Number of redoes to perform.                                                                           |
 
+| **/clearhistory (or /clearc)**                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Clear your history.                                                                                    |
+| **Usage**                      | `/clearhistory`                                                                                        |
+
 ***
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
@@ -397,11 +402,10 @@
 | `(direction)`                  | The direction to flip, defaults to look direction.                                                     |
 | `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
-| **/clearclipboard**                                                                                                                   | |
+| **/clearclipboard (or /clearc)**                                                                                                      | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Clear your clipboard.                                                                                  |
 | **Usage**                      | `/clearclipboard`                                                                                      |
-
 
 ***
 
