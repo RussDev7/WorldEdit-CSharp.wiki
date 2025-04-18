@@ -6,8 +6,8 @@ This project was designed to be as deployable as possible and to be ready to go 
 
 | **WorldHeights:**                                                                                                                                     |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Two integer values defining the `Y` positions of your worlds _top_ and _bottom_.                                                                      |
-| **Example:** `= (62, -62)` The worlds max height is _62_, while the worlds bottom is _-62_.                                                           |
+| Two integer values defining the _bottom_ and _top_ `Y` positions of your world.                                                                       |
+| **Example:** `= (-64, 64)` The worlds bottom Y value is _-64_, while the worlds top Y value is _64_.                                                  |
 
 | **ItemIDValues:**                                                                                                                                     |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
