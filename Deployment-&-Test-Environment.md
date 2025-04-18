@@ -17,7 +17,7 @@ This project was designed to be as deployable as possible and to be ready to go 
 | **ChunkSize:**                                                                                                                                        |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Two integer values defining the `Size` of the world chunks via _WidthX_ and _LengthZ_.                                                               |
-| **Example:** `new Tuple<int, int>(24, 24)` The chunk size is X _24_ and Z _24_. Most games keep these values equal.                                   |
+| **Example:** `new Tuple<int, int>(24, 24)` The chunk size is _X=24_ and _Z=24_. Most games keep these values equal.                                   |
 
 | **AirID:**                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
