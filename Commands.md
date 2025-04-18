@@ -113,6 +113,12 @@
 | `[pos1]`                       | Targeted block to set the primary position to.                                                         |
 | `[pos2..]`                     | Targeted block to add as secondary positions.                                                          |
 
+| **/chunk**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Set the selection to your current chunk.                                                               |
+| **Usage**                      | `/chunk (coordinates)`                                                                                 |
+| `(coordinates)`                | The chunk to select.                                                                                   |
+
 | **/wand**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Get the wand item.                                                                                     |
