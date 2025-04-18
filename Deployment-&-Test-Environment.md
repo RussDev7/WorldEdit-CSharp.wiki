@@ -7,17 +7,17 @@ This project was designed to be as deployable as possible and to be ready to go 
 | **WorldHeights:**                                                                                                                                     |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Two integer values defining the `Y` positions of your worlds _top_ and _bottom_.                                                                      |
-| **Example:** `new Tuple<int, int>(62, -62)` The worlds max height is _62_, while the worlds bottom is _-62_.                                          |
+| **Example:** `= (62, -62)` The worlds max height is _62_, while the worlds bottom is _-62_.                                                           |
 
 | **ItemIDValues:**                                                                                                                                     |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Two integer values defining the `Minimum` and `Maximum` _block ids_ of your game or project.                                                          |
-| **Example:** `new Tuple<int, int>(0, 93)` The minimum block id is _0_, while the max id is _93_.                                                      |
+| **Example:** `= (0, 93)` The minimum block id is _0_, while the max id is _93_.                                                                       |
 
 | **ChunkSize:**                                                                                                                                        |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Two integer values defining the `Size` of the world chunks via _WidthX_ and _LengthZ_.                                                                |
-| **Example:** `new Tuple<int, int>(24, 24)` The chunk size is _X=24_ and _Z=24_. Most games keep these values equal.                                   |
+| **Example:** `= (24, 24)` The chunk size is _X=24_ and _Z=24_. Most games keep these values equal.                                                    |
 
 | **AirID:**                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
