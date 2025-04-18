@@ -106,17 +106,67 @@
 | `[pos1]`                       | Coordinates to set the primary position to.                                                            |
 | `[pos2..]`                     | Coordinates to add as secondary positions.                                                             |
 
+| **/hpos**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Set position to targeted block.                                                                        |
+| **Usage**                      | `/pos [hpos1/hpos2..]`                                                                                 |
+| `[pos1]`                       | Targeted block to set the primary position to.                                                         |
+| `[pos2..]`                     | Targeted block to add as secondary positions.                                                          |
+
 | **/wand**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Get the wand item.                                                                                     |
 | **Usage**                      | `/wand [on/off]`                                                                                       |
 | `[on/off]`                     | Toggles on or off the wands functionality.                                                             |
 
+| **/contract**                                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Contract the selection area.                                                                           |
+| **Usage**                      | `/contract [amount] (direction)`                                                                       |
+| `[amount]`                     | Amount to contract the selection by.                                                                   |
+| `(direction)`                  | Direction to contract.                                                                                 |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
+
+| **/shift**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Shift the selection area.                                                                              |
+| **Usage**                      | `/shift [amount] (direction)`                                                                          |
+| `[amount]`                     | Amount to shift the selection by.                                                                      |
+| `(direction)`                  | Direction to shift.                                                                                    |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
+
+| **/trim**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Minimize the selection to encompass matching blocks.                                                   |
+| **Usage**                      | `/trim [mask block(,array)]`                                                                           |
+| `[mask block(,array)]`         | Mask of blocks to keep within the selection.                                                           |
+
+| **/size**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Get information about the selection.                                                                   |
+| **Usage**                      | `/size (clipboard)`                                                                                    |
+| `(clipboard)`                  | Get clipboard info instead.                                                                            |
+
 | **/count**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Counts the number of blocks matching a mask.                                                           |
 | **Usage**                      | `/count [find block(,array)]`                                                                          |
 | `[find block(,array)]`         | The mask of blocks to match.                                                                           |
+
+| **/distr**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Get the distribution of blocks in the selection.                                                       |
+| **Usage**                      | `/distr (clipboard) (page)`                                                                            |
+| `(clipboard)`                  | Get the distribution of the clipboard instead.                                                         |
+| `(page)`                       | Gets page from a previous distribution.                                                                |
+
+| **/expand**                                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Expand the selection area.                                                                             |
+| **Usage**                      | `/expand [amount(vert)] (direction)`                                                                   |
+| `[amount(vert)]`               | Amount to expand the selection by, can be `vert` to expand to the whole vertical column.               |
+| `(direction)`                  | Direction to expand.                                                                                   |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
 ***
 
