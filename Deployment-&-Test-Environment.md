@@ -16,8 +16,8 @@ This project was designed to be as deployable as possible and to be ready to go 
 
 | **ChunkSize:**                                                                                                                                        |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Two integer values defining the `Size` of the world chunks via _WidthX_ and _LengthZ_.                                                                |
-| **Example:** `= (24, 24)` The chunk size is _X=24_ and _Z=24_. Most games keep these values equal.                                                    |
+| Two integer values defining the `Size` of the _WidthX_ and _LengthZ_ of world chunks.                                                                 |
+| **Example:** `= (24, 24)` The chunk size is _X=24_ and _Z=24_. (Most games keep these values equal).                                                  |
 
 | **AirID:**                                                                                                                                            |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
