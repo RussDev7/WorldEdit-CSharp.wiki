@@ -25,7 +25,7 @@ using static WorldEdit;
     * Refer to the commented text to understand the lines to paste within;
     * _Between:_ `this.spriteBatch.Begin();`
     * _And:_ `for (int i = 0; i < this._game.CurrentNetworkSession.AllGamers.Count; i++)`
-```csharp
+```c
 // this.spriteBatch.Begin();
 //
 /// <summary>
