@@ -1,3 +1,10 @@
+# Want to see selection lines?
+To see lines showing your selection, you can:
+
+* Feel free to check out the plug-n-play [WorldEdit CUI Addon](https://github.com/RussDev7/WorldEdit-CSharp/wiki/WorldEdit-CUI-(Addon)) class that adds client-side outline visuals to your selection.
+* This addon be be toggled on or off in-game via the new `/cui [on/off]` command.
+
+
 # Getting Around
 
 First, let’s figure out how you can get around quickly.
