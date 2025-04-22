@@ -35,7 +35,7 @@ OutlineSelectionWithGrid(e.Device, view, projection, _pointToLocation1, _pointTo
 //
 // for (int i = 0; i < this._game.CurrentNetworkSession.AllGamers.Count; i++)
 ```
-8. Click the green `C#` _(Add Source Code)_ button from the bottom and upload `XNA_WorldEditCUI.cs` or `Unity_WorldEditCUI.cs`.
+8. Click the green `C#` _(Add Source Code)_ button from the bottom and upload `XNA-or-Unity_WorldEditCUI.cs`.
 9. Finally click the save all icon from the top (or `File > Save All`) and click 'ok'.
 
 # Gallery
