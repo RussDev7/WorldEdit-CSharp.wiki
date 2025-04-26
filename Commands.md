@@ -545,7 +545,7 @@
 | **/removenear (or /nuke)**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Remove all blocks within a cylindrical radii.                                                          |
-| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)] (pos1)`                                    |
+| **Usage**                      | `/removenear [radii] (pos1)`                                                                           |
 | `[radii]`                      | The radii of the circular region.                                                                      |
 | `(pos1)`                       | Use _position1_ rather then the users location.                                                        |
 
@@ -560,7 +560,7 @@
 
 | **/snow**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Places a pattern of blocks on ground level around position 1.                                          |
+| **Description**                | Places a pattern of blocks on ground level.                                                            |
 | **Usage**                      | `/snow [block(,array)] [radius] (pos1)`                                                                |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
 | `[radius]`                     | The radius around position 1 to place blocks.                                                          |
