@@ -290,13 +290,6 @@
 | `(snow)`                       | Place the clipboard on ground level.                                                                   |
 | `(default(,array))`            | The pattern of blocks to replace the clipboard with.                                                   |
 
-| **/snow**                                                                                                                             | |
-|---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Places a pattern of blocks on ground level around position 1.                                          |
-| **Usage**                      | `/snow [block(,array)] [radius]`                                                                       |
-| `[block(,array)]`              | The pattern of blocks to set.                                                                          |
-| `[radius]`                     | The radius around position 1 to place blocks.                                                          |
-
 | **/forest**                                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Make a forest within the region.                                                                       |
@@ -552,13 +545,23 @@
 | **/removenear (or /nuke)**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Remove all blocks within a cylindrical radii.                                                          |
-| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)]`                                           |
+| **Usage**                      | `/massreplace [radii] [source block,(all)] [to block,(all)] (pos1)`                                    |
 | `[radii]`                      | The radii of the circular region.                                                                      |
+| `(pos1)`                       | Use _position1_ rather then the users location.                                                        |
 
 | **/replacenear (or /renear)**                                                                                                         | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Replace all blocks within a cylindrical radii with another.                                            |
-| **Usage**                      | `/replacenear [radii] [source block,(all)] [to block,(all)]`                                           |
+| **Usage**                      | `/replacenear [radii] [source block,(all)] [to block,(all)] (pos1)`                                    |
 | `[radii]`                      | The radii of the circular region.                                                                      |
 | `[source block,(all)]`         | The mask representing blocks to replace. Use `all` to replace all blocks.                              |
 | `[to block,(all)]`             | The pattern of blocks to replace with. Use `all` to use all blocks.                                    |
+| `(pos1)`                       | Use _position1_ rather then the users location.                                                        |
+
+| **/snow**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Places a pattern of blocks on ground level around position 1.                                          |
+| **Usage**                      | `/snow [block(,array)] [radius] (pos1)`                                                                |
+| `[block(,array)]`              | The pattern of blocks to set.                                                                          |
+| `[radius]`                     | The radius around position 1 to place blocks.                                                          |
+| `(pos1)`                       | Use _position1_ rather then the users location.                                                        |
