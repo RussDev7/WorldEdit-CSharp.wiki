@@ -439,8 +439,9 @@
 | **/paste**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Paste the clipboard’s contents.                                                                        |
-| **Usage**                      | `/paste (useAir)`                                                                                      |
+| **Usage**                      | `/paste (useAir) (pos1)`                                                                               |
 | `(useAir)`                     | Retain all air blocks from within the clipboard (_true_ by default).                                   |
+| `(pos1)`                       | Paste at _position1_ rather then the users location & offset.                                          |
 
 | **/rotate**                                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
