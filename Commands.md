@@ -185,6 +185,12 @@
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
 | `(hollow)`                     | Generate a hollow shape.                                                                               |
 
+| **/break**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Breaks all blocks in the region (drops items).                                                         |
+| **Usage**                      | `/break (mask block(,array))`                                                                          |
+| `(mask block(,array))`         | Mask of blocks to break within the selection. No mask breaks all blocks.                               |
+
 | **/line**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Draws line segments between two positions.                                                             |
