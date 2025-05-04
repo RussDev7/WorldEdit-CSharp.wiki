@@ -73,6 +73,11 @@ This project was designed to be as deployable as possible and to be ready to go 
 | A method for placing a block ID at a specified vector3 (XYZ) location.                                                                                |
 | **Example:** `DNA.CastleMinerZ.Net.AlterBlockMessage.Send(player, location, blockID)` CastleMinerZ's interpretation.                                  |
 
+| **DropItem():**                                                                                                                                       |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|
+| A method for dropping an item ID at a specified vector3 (XYZ) location.                                                                               |
+| **Example:** `DNA.CastleMinerZ.PickupManager.Instance.CreatePickup(CreateItem(item, 1), location, true, false)` CastleMinerZ's interpretation.        |
+
 | **TeleportUser():**                                                                                                                                   |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|
 | A method for teleporting the user to a specified vector3 (XYZ) location.                                                                              |
