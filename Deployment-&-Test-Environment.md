@@ -333,6 +333,12 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
 
 </details>
 
+> Only used in external plugin deployments.
+> | **/fullbright**                                                                                                                                   | |
+> |---------------------------------------------------------------------------------------------------------------------------------------------------|-|
+> | **Description**                | Force all tiles to use the max light level.                                                                        |
+> | **Usage**                      | `/fullbright`                                                                                                      |
+
 | **/teleport (or /tp)**                                                                                                                              | |
 |-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Teleport the player to a new position.                                                                               |
