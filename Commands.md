@@ -483,7 +483,15 @@
 
 | **Tip:**                                                                                                                                |
 |-----------------------------------------------------------------------------------------------------------------------------------------|
-| **Tool** `/commands` cannot use aliases (shortcuts).                                                                                       |
+| **Tool** `/commands` cannot use aliases (shortcuts).                                                                                    |
+
+| **/navwand**                                                                                                                          | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Navigation wand tool.                                                                                  |
+| **Usage**                      | `/navwand (on\|off\|ite\|id\|none)`                                                                    |
+| `(on/off)`                     | Toggles on or off the tool functionality.                                                              |
+| `(item\|id)`                   | Sets the navwand item by _enum name_ or _numeric ID_ and enables it.                                   |
+| `(none)`                       | Disables the navwand. The last non-none item is remembered for the next enable.                        |
 
 ***
 
