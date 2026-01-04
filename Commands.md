@@ -480,13 +480,14 @@
 | **Description**                | Pastes the copied chunk(s) clipboard around the player's current chunk.                                |
 | **Usage**                      | `/pastechunk (useAir) (force)`                                                                         |
 | `(useAir)`                     | Skips air blocks when pasting. Default is to paste everything (including air).                         |
-| `(force)`                      | Bypasses the chunk-alignment check and pastes anyway.                                                  |
+| `(force)`                      | `force` or `override` bypasses the chunk-alignment check and pastes anyway.                            |
 
 | **/delchunk**                                                                                                                         | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Deletes the contents of your current chunk(s) without copying.                                         |
-| **Usage**                      | `/delchunk (chunkRadius)`                                                                              |
+| **Description**                | Deletes the contents of your current chunk(s). Undoable by default.                                    |
+| **Usage**                      | `/delchunk (chunkRadius) (noundo)`                                                                     |
 | `(chunkRadius)`                | Radius of chunks to delete (1 = 1x1, 2 = 3x3, 3 = 5x5, etc.). Defaults to 1.                           |
+| `(noundo)`                     | `true` / `noundo` / `nohistory` / `skipundo` skips recording undo/redo history for this delete.        |
 
 ***
 
