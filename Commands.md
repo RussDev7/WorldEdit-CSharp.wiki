@@ -600,8 +600,9 @@
 
 | **/snow**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Places a pattern of blocks on ground level.                                                            |
+| **Description**                | Places a block pattern at random positions within a square radius.                                     |
 | **Usage**                      | `/snow [block(,array)] [radius] (pos1)`                                                                |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
-| `[radius]`                     | The radius around position 1 to place blocks.                                                          |
-| `(pos1)`                       | Use _position1_ rather then the users location.                                                        |
+| `[radius]`                     | Circle radius around you (or pos1). Ignored in region mode.                                            |
+| `(pos1\|region)`               | `pos1` uses _position1_ as the center. `region` uses the current selection (_pos1_ + _pos2_).          |
+| `(replaceSurface)`             | `true` / `replace` / `surface` places blocks directly on the first solid block found. Default: (y+1).  |
