@@ -116,8 +116,8 @@
 | **/chunk**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Set the selection to your current chunk.                                                               |
-| **Usage**                      | `/chunk (coordinates)`                                                                                 |
-| `(coordinates)`                | The chunk to select.                                                                                   |
+| **Usage**                      | `/chunk (chunkRadius\|coordinates)`                                                                    |
+| `(chunkRadius\|coordinates)`   | The chunk to select.                                                                                   |
 
 | **/wand**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
@@ -462,6 +462,31 @@
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Clear your clipboard.                                                                                  |
 | **Usage**                      | `/clearclipboard`                                                                                      |
+
+| **/copychunk**                                                                                                                        | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Copies the current chunk or a 16x16 range of chunks into the chunk clipboard.                          |
+| **Usage**                      | `/copychunk (chunkRadius)`                                                                             |
+| `(chunkRadius)`                | Radius of chunks to copy (1 = 1x1, 2 = 3x3, 3 = 5x5, etc.). Defaults to 1.                             |
+
+| **/cutchunk**                                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Cuts the current chunk or a 16x16 range of chunks into the chunk clipboard.                            |
+| **Usage**                      | `/cutchunk(chunkRadius)`                                                                               |
+| `(chunkRadius)`                | Radius of chunks to cut (1 = 1x1, 2 = 3x3, 3 = 5x5, etc.). Defaults to 1.                              |
+
+| **/pastechunk**                                                                                                                       | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Pastes the copied chunk(s) clipboard around the player's current chunk.                                |
+| **Usage**                      | `/pastechunk (useAir) (force)`                                                                         |
+| `(useAir)`                     | Skips air blocks when pasting. Default is to paste everything (including air).                         |
+| `(force)`                      | Bypasses the chunk-alignment check and pastes anyway.                                                  |
+
+| **/delchunk**                                                                                                                         | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Deletes the contents of your current chunk(s) without copying.                                         |
+| **Usage**                      | `/delchunk (chunkRadius)`                                                                              |
+| `(chunkRadius)`                | Radius of chunks to delete (1 = 1x1, 2 = 3x3, 3 = 5x5, etc.). Defaults to 1.                           |
 
 ***
 
