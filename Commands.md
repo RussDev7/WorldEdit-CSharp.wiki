@@ -252,6 +252,12 @@
 | `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
 | `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
+| **/regen**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Regenerates the contents of the selection.                                                             |
+| **Usage**                      | `/regen (seed)`                                                                                        |
+| `(seed)`                       | The seed to regenerate with, otherwise uses world seed.                                                |
+
 | **/stretch (or /str)**                                                                                                                | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Stretch the contents of the selection.                                                                 |
