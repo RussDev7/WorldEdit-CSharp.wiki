@@ -218,6 +218,11 @@
 | **Usage**                      | `/overlay [replace block(,array)]`                                                                     |
 | `[replace block(,array)]`      | The pattern of blocks to overlay the area with.                                                        |
 
+| **/naturalize (or /natur)**                                                                                                           | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | 3 layers of dirt on top then rock below.                                                               |
+| **Usage**                      | `/naturalize`                                                                                          |
+
 | **/walls**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Build the four sides of the selection.                                                                 |
