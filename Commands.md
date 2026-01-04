@@ -283,8 +283,8 @@
 | **Description**                | Fills only the outer-most air blocks of an object contained in this selection.                         |
 | **Usage**                      | `/wrap [replace block(,array)] (wrap direction(s)(all)) (exclude direction(s))`                        |
 | `[replace block(,array)]`      | The pattern of blocks to wrap the area with.                                                           |
-| `(wrap direction(s)(all))`     | Comma-separated directions to apply (e.g., _posX,posZ_ or _x+,z+_). Use `all` to wrap all directions.  |
-| `(exclude direction(s))`       | Comma-separated directions to exclude (e.g., _up,down_ or _u,d_).                                      |
+| `(wrap direction(s)(all))`     | Comma-separated directions to apply (e.g., _up,down_ or _u,d_). Use `all` to wrap all directions.      |
+| `(exclude direction(s))`       | Comma-separated directions to exclude (e.g., _posX,posZ_ or _x+,z+_).                                  |
 | `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 | `Shorthand:`                   | ``[x+\|x-\|z+\|z-\|u\|d\|+x\|-x\|+z\|-z\|+y\|-y]``                                                     |
 
