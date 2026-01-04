@@ -463,26 +463,26 @@
 | **Description**                | Clear your clipboard.                                                                                  |
 | **Usage**                      | `/clearclipboard`                                                                                      |
 
-| **/copychunk**                                                                                                                        | |
+| **/copychunk (or /copyc)**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Copies the current chunk or a 16x16 range of chunks into the chunk clipboard.                          |
 | **Usage**                      | `/copychunk (chunkRadius)`                                                                             |
 | `(chunkRadius)`                | Radius of chunks to copy (1 = 1x1, 2 = 3x3, 3 = 5x5, etc.). Defaults to 1.                             |
 
-| **/cutchunk**                                                                                                                         | |
+| **/cutchunk (or /cutc)**                                                                                                              | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Cuts the current chunk or a 16x16 range of chunks into the chunk clipboard.                            |
 | **Usage**                      | `/cutchunk(chunkRadius)`                                                                               |
 | `(chunkRadius)`                | Radius of chunks to cut (1 = 1x1, 2 = 3x3, 3 = 5x5, etc.). Defaults to 1.                              |
 
-| **/pastechunk**                                                                                                                       | |
+| **/pastechunk (or /pastec)**                                                                                                          | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Pastes the copied chunk(s) clipboard around the player's current chunk.                                |
 | **Usage**                      | `/pastechunk (useAir) (force)`                                                                         |
 | `(useAir)`                     | Skips air blocks when pasting. Default is to paste everything (including air).                         |
 | `(force)`                      | `force` or `override` bypasses the chunk-alignment check and pastes anyway.                            |
 
-| **/delchunk**                                                                                                                         | |
+| **/delchunk (or /delc)**                                                                                                              | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Deletes the contents of your current chunk(s). Undoable by default.                                    |
 | **Usage**                      | `/delchunk (chunkRadius) (noundo)`                                                                     |
