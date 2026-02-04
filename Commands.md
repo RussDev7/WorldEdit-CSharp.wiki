@@ -86,14 +86,14 @@
 | **/up**                                                                                                                               | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go upwards some distance.                                                                              |
-| **Usage**                      | `/up [amount]`                                                                                         |
-| `[amount]`                     | Distance to go upwards.                                                                                |
+| **Usage**                      | `/up [amount|max]`                                                                                     |
+| `[amount|max]`                 | Distance to go upwards. Use `max` to use the max height.                                               |
 
 | **/down**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go downwards some distance.                                                                            |
-| **Usage**                      | `/down [amount]`                                                                                       |
-| `[amount]`                     | Distance to go downwards.                                                                              |
+| **Usage**                      | `/down [amount|max]`                                                                                   |
+| `[amount|max]`                 | Distance to go downwards. Use `max` to use the max depth.                                              |
 
 ***
 
