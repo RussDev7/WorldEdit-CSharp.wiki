@@ -270,11 +270,11 @@
 | **/spell**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Draws a text made of blocks relative to position 1.                                                    |
-| **Usage**                      | `/spell [words(@linebreak)/(/paste)] [block(,array)] (flip) (rotate)`                                  |
+| **Usage**                      | `/spell [words(@linebreak)/(/paste)] [block(,array)] (flip) (rot|rotate)`                              |
 | `[words(@linebreak)/(/paste)]` | The text to be interpreted. Use `@` for a line break. Use `/paste` to use clipboard.                   |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
-| `(flip)`                       | Flip the text across the origin.                                                                       |
-| `(rotate)`                     | Rotates the text across the origin axis.                                                               |
+| `(flip)`                       | Flip the text across the origin. Use `flip` or `true|false`.                                           |
+| `(rot|rotate)`                 | Rotates the text `(90|180|270|360)` degrees around the origin axis. Use `rot=|rotate=` to bypass flip. |
 
 | **/hollow**                                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
