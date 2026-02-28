@@ -310,16 +310,22 @@
 
 | **/forest**                                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Make a forest within the region.                                                                       |
-| **Usage**                      | `/forest [density] (max height)`                                                                       |
+| **Description**                | Make a forest within the region, or in a circle around pos1.                                           |
+| **Usage**                      | `/forest [density] (max height) (snow_radius)`                                                         |
 | `[density]`                    | The density of the forest.                                                                             |
-| `(max height)`                 | The max tree height.                                                                                   |
+| `(max height)`                 | The max tree height. Default: 8.                                                                                   |
+| `(snow_radius)`                | Places trees in a circle radius around position 1 instead of using a region.                                                              |
 
 | **/tree**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Make a tree at position 1.                                                                             |
 | **Usage**                      | `/tree (max height)`                                                                                   |
 | `(max height)`                 | The max tree height.                                                                                   |
+
+| **/break**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Mines and drops all blocks within the region.                                                          |
+| **Usage**                      | `/break`                                                                                               |
 
 ***
 
