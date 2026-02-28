@@ -313,8 +313,8 @@
 | **Description**                | Make a forest within the region, or in a circle around pos1.                                           |
 | **Usage**                      | `/forest [density] (max height) (snow_radius)`                                                         |
 | `[density]`                    | The density of the forest.                                                                             |
-| `(max height)`                 | The max tree height. Default: 8.                                                                                   |
-| `(snow_radius)`                | Places trees in a circle radius around position 1 instead of using a region.                                                              |
+| `(max height)`                 | The max tree height. Default: 8.                                                                       |
+| `(snow_radius)`                | Places trees in a circular radius around position 1 instead of using a region.                         |
 
 | **/tree**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
