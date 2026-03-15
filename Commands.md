@@ -623,4 +623,5 @@
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
 | `[radius]`                     | Circle radius around you (or pos1). Ignored in region mode.                                            |
 | `(pos1\|region)`               | `pos1` uses _position1_ as the center. `region` uses the current selection (_pos1_ + _pos2_).          |
+| `(worldY)`                     | Optional region mode switch. Begins scanning from `WorldHeights.MaxY` instead of the region's `maxY`.  |
 | `(replaceSurface)`             | `true` / `replace` / `surface` places blocks directly on the first solid block found. Default: (y+1).  |
