@@ -283,10 +283,10 @@
 | `(block(,array))`              | The pattern of blocks to replace the hollowed area with.                                               |
 | `(thickness)`                  | The thickness of the line.                                                                             |
 
-| **/fill**                                                                                                                             | |
+| **/fillshape**                                                                                                                        | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Fills only the inner-most blocks of an object contained in this selection.                             |
-| **Usage**                      | `/fill [block(,array)]`                                                                                |
+| **Usage**                      | `/fillshape [block(,array)]`                                                                           |
 | `(block(,array))`              | The pattern of blocks to replace the hollow area with.                                                 |
 
 | **/wrap**                                                                                                                             | |
@@ -599,6 +599,33 @@
 ***
 
 # [Utility Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#utility-commands)
+
+
+| **/fill**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Fills connected air columns from the targeted block.                                                   |
+| **Usage**                      | `/fill [block(,array)] [radius] (depth) (direction)`                                                   |
+| `[block(,array)]`              | The pattern of blocks to fill the area with.                                                           |
+| `[radius]`                     | The spherical radius around the targeted block to search for connected air.                            |
+| `(depth)`                      | Maximum fill distance along the chosen direction. Defaults to `1`.                                     |
+| `(direction)`                  | Direction to continue the fill. Defaults to the direction you are facing toward the cursor.            |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
+
+| **/fillr**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Recursively fills connected air from the targeted block.                                               |
+| **Usage**                      | `/fillr [block(,array)] [radius] (depth) (direction)`                                                  |
+| `[block(,array)]`              | The pattern of blocks to fill the area with.                                                           |
+| `[radius]`                     | The spherical radius around the targeted block to search for connected air.                            |
+| `(depth)`                      | Maximum recursive fill distance along the chosen direction. Defaults to unlimited.                     |
+| `(direction)`                  | Direction used to measure depth. Defaults to the direction you are facing toward the cursor.           |
+| `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
+
+| **/drain**                                                                                                                            | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Drains connected liquid near the targeted block.                                                       |
+| **Usage**                      | `/drain [radius]`                                                                                      |
+| `[radius]`                     | The spherical radius around the targeted block to search for connected lava blocks.                    |
 
 | **/removenear (or /nuke)**                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
