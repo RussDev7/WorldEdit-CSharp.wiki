@@ -47,6 +47,13 @@
 | **Description**                | Clear your history.                                                                                    |
 | **Usage**                      | `/clearhistory`                                                                                        |
 
+| **/undorecord (toggle\|on\|off\|check)**                                                                                              | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Toggle recording of undo/redo snapshot data (persists to config).                                      |
+| **Usage**                      | `/undorecord`                                                                                          |
+| `(toggle\|on\|off)`              | `toggle` flips the current state. `on` enables undo recording. `off` disables undo recording.          |
+| `(check)`                      | Displays whether undo recording is currently ON or OFF.                                                |
+
 ***
 
 # [Navigation Commands](https://github.com/RussDev7/WorldEdit-CSharp/wiki/Commands#navigation-commands)
