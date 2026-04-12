@@ -18,8 +18,8 @@ Please note, this is an addon, and requires [WorldEditCSharp](https://github.com
 - _**Namespaces:**_
 ```csharp
 // These namespaces are required for the 'WorldEditCUI' class.
+using static WorldEdit.WorldEditCore;
 using static XNA_WorldEditCUI;
-using static WorldEdit;
 ```
 - _**Main Function:**_
     * Refer to the commented text to understand the lines to paste within;
