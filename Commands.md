@@ -652,7 +652,7 @@
 
 | **/snow**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
-| **Description**                | Places a block pattern at random positions within a square radius.                                     |
+| **Description**                | Places a pattern of blocks on ground level or within the selected region.                              |
 | **Usage**                      | `/snow [block(,array)] [radius] (pos1\|region) (replaceSurface)`                                       |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
 | `[radius]`                     | Circle radius around you (or pos1). Ignored in region mode.                                            |
