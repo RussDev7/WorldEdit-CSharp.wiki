@@ -372,3 +372,14 @@ These are some tools that where used for the showcasing of WorldEdit. These comm
   > | Add:      | `if (DNA.CastleMinerZ.UI.InGameHUD._hideUI) return;`                                                                                  |
 
 </details>
+
+| **/seed**                                                                                                                                           | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Displays the current world seed.                                                                                     |
+| **Usage**                      | `/seed`                                                                                                              |
+
+| **/cui**                                                                                                                                            | |
+|-----------------------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Toggles selection-visual support for the WorldEditCUI addon hook.                                                    |
+| **Usage**                      | `/cui (on/off)`                                                                                                      |
+| `(on/off)`                     | Optional switch to explicitly turn the feature on or off. If omitted, the command toggles the current state.         |
