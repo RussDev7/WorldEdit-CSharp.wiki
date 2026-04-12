@@ -663,7 +663,7 @@
 | **/randomplace**                                                                                                                      | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Places a block pattern at random positions within a square radius.                                     |
-| **Usage**                      | `/snow [block(,array)] [radius] (amount) (replaceSurface)`                                             |
+| **Usage**                      | `/randomplace [block(,array)] [radius] (amount) (replaceSurface)`                                      |
 | `[block(,array)]`              | The pattern of blocks to set.                                                                          |
 | `[radius]`                     | Circle radius around you (or pos1). Ignored in region mode.                                            |
 | `(amount)`                     | How many random placements to attempt.                                                                 |
