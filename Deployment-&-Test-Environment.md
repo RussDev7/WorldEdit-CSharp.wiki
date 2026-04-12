@@ -112,7 +112,7 @@ This post is rather providing information aimed at giving mod developers, contri
 5. Navigate to `CastleMinerZ > DNA.CastleMinerZ.UI > PlainChatInputScreen > _textEditControl_EnterPressed`
 6. Right click the code and click Edit Method.
 7. Paste in all of the contents from `WE_Example.cs`.
-8. Click the green `C#` _(Add Source Code)_ button from the bottom and upload `WorldEdit.cs`.
+8. Click the green `C#` _(Add Source Code)_ button from the bottom and upload `WorldEdit.cs`, `AsyncBlockPlacer.cs`, & `AsyncFrameYield.cs`.
 9. Remove the following code from the bottom of the window and click compile.
 ```csharp
 /// <summary>
