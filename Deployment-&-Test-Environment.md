@@ -130,6 +130,14 @@ public PlainChatInputScreen(bool drawBehind) : base(drawBehind)
 ```
 10. Finally click the save all icon from the top (or `File > Save All`) and click 'ok'.
 
+### **NEW (Async Update):**
+11. Navigate to `CastleMinerZ > DNA.CastleMinerZ > CastleMinerZGame > Update`
+12. Click the _Reload All Assemblies_ button within `File > Reload All Assemblies`.
+12. Right click the code and click Edit Method.
+13. Paste in all of the contents from `GameTick_Example.cs`.
+14. Finally click the save all icon from the top (or `File > Save All`) and click 'ok'.
+
+
 ![DnSpyMethodEditing](https://github.com/user-attachments/assets/ea0761fc-e78d-4dc3-ad57-4e618ae5eaf4)
 
 ***
