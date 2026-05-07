@@ -253,10 +253,12 @@
 | **/stack**                                                                                                                            | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Repeat the contents of the selection.                                                                  |
-| **Usage**                      | `/stack (amount) (direction) (useAir)`                                                                 |
+| **Usage**                      | `/stack (amount) (direction) (useAir) (mask block(,array))`                                            |
 | `(amount)`                     | # of copies to stack.                                                                                  |
 | `(direction)`                  | Direction to stack.                                                                                    |
 | `(useAir)`                     | Retain all air blocks from within the region (_true_ by default).                                      |
+| `(mask block(,array))`         | Optional source-block mask. When provided, only matching blocks from the selection are stacked.        |
+| `Example:`                     | ``/stack 10 up false goldwall,diamondwall``                                                            |
 | `Valid Directions:`            | ``[posX\|negX\|posZ\|negZ\|Up\|Down]``                                                                 |
 
 | **/regen**                                                                                                                            | |
