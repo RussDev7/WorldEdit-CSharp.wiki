@@ -317,6 +317,14 @@
 | `(snow)`                       | Place the clipboard on ground level.                                                                   |
 | `(default(,array))`            | The pattern of blocks to replace the clipboard with.                                                   |
 
+| **/maze**                                                                                                                             | |
+|---------------------------------------------------------------------------------------------------------------------------------------|-|
+| **Description**                | Generates a maze inside the selected region. Supports single-floor and multi-floor maze layouts.       |
+| **Usage**                      | `/maze [block(,array)] (space) (multiFloor)`                                                           |
+| `[block(,array)]`              | The wall pattern to build the maze from.                                                               |
+| `(space)`                      | Corridor width. Defaults to `1`. Larger values make wider paths and use fewer maze cells.              |
+| `(multiFloor)`                 | `true` / `false`. If `true`, builds stacked maze floors when the selected region is tall enough.       |
+
 | **/forest**                                                                                                                           | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Make a forest within the region, or in a circle around pos1.                                           |
