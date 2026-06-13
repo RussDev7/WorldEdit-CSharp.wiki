@@ -51,7 +51,7 @@
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Toggle recording of undo/redo snapshot data (persists to config).                                      |
 | **Usage**                      | `/undorecord`                                                                                          |
-| `(toggle\|on\|off)`              | `toggle` flips the current state. `on` enables undo recording. `off` disables undo recording.          |
+| `(toggle\|on\|off)`            | `toggle` flips the current state. `on` enables undo recording. `off` disables undo recording.          |
 | `(check)`                      | Displays whether undo recording is currently ON or OFF.                                                |
 
 ***
@@ -93,14 +93,14 @@
 | **/up**                                                                                                                               | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go upwards some distance.                                                                              |
-| **Usage**                      | `/up [amount|max]`                                                                                     |
-| `[amount|max]`                 | Distance to go upwards. Use `max` to use the max height.                                               |
+| **Usage**                      | `/up [amount\|max]`                                                                                    |
+| `[amount\|max]`                | Distance to go upwards. Use `max` to use the max height.                                               |
 
 | **/down**                                                                                                                             | |
 |---------------------------------------------------------------------------------------------------------------------------------------|-|
 | **Description**                | Go downwards some distance.                                                                            |
-| **Usage**                      | `/down [amount|max]`                                                                                   |
-| `[amount|max]`                 | Distance to go downwards. Use `max` to use the max depth.                                              |
+| **Usage**                      | `/down [amount\|max]`                                                                                  |
+| `[amount\|max]`                | Distance to go downwards. Use `max` to use the max depth.                                              |
 
 ***
 
